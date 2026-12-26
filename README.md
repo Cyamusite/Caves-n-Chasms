@@ -2,7 +2,6 @@
 # Caves-n-Chasms
 A datapack/Resourcepack built for the server of the same name
 
-
 # Crafting
 ### Existing Items:
 >
@@ -26,6 +25,18 @@ A datapack/Resourcepack built for the server of the same name
 >
 >Tuff  
 ![Tuff Recipe](https://media.discordapp.net/attachments/1561164544062132324/1586240589228154953/image.png?ex=6b30952b&is=6b2f43ab&hm=e3b41ffc412ef0e1e0912aab9b1b03983869f583b0f49bc732cf095d98ad9845&format=webp&quality=lossless)
+>
+>Netherrack  
+![Cobblestone mixed with magma block](https://media.discordapp.net/attachments/1561164544062132324/1586255419305893928/image.png?ex=6b30a2fb&is=6b2f517b&hm=262032104779e9883ecd9bcfc3ed0292192e8d00b259e94efd3ba8c4839cca8b&format=webp&quality=lossless)
+>
+>Wheat Seeds From Wheat  
+![Wheat](https://media.discordapp.net/attachments/1561164544062132324/1586255912757366794/image.png?ex=6b30a370&is=6b2f51f0&hm=60d093d6f72535cf51f041a4a954098ff3e3127b1be3e5362f3fe7e23641d828&format=webp&quality=lossless)
+>
+>Beetroot Seeds From Beetroot  
+![enter image desc](https://media.discordapp.net/attachments/1561164544062132324/1586252674859532338/image.png?ex=6b30a06c&is=6b2f4eec&hm=41651819a12bc18d16ac94f86bcc1e9dd7654ae071f11d83f8a594d330614f60&format=webp&quality=lossless)
+>
+>Sugar From Beetroot  
+![enter image desc](https://media.discordapp.net/attachments/1561164544062132324/1586253286309232691/image.png?ex=6b30a0fe&is=6b2f4f7e&hm=d563f3f8e9babd582a5d7277b9441969f4952e870b32fa5f7be3cee7de0164a3&format=webp&quality=lossless)
 >
 >Paper From Bark  
 ![enter image description here](https://media.discordapp.net/attachments/1561164544062132324/1572842806941057034/image.png?ex=6b2ff643&is=6b2ea4c3&hm=7896aede42b2f00d2e3e1ef366aef64dc3a6f5ec2d0bbd90a0512b6c8b23d925&format=webp&quality=lossless)
@@ -81,6 +92,9 @@ A datapack/Resourcepack built for the server of the same name
 >
 >Rose Gold Tools  
 ![Rose Gold Ingot in place of a vanilla item](https://media.discordapp.net/attachments/1561164544062132324/1568857759451975751/image.png?ex=6b2ff765&is=6b2ea5e5&hm=222a5b965f7fce01121dc13e5a48767861bc0db29479174ca37090fe99fa43db&format=webp&quality=lossless)
+>
+>Wearable Leather Horse Armor (Usefull for dyable Hat Renames)  
+![Leather Horse Armor](https://media.discordapp.net/attachments/1561164544062132324/1586256211785818297/image.png?ex=6b30a3b8&is=6b2f5238&hm=edefb36bda8ad890c3104fae3114630e8de2f8a315bb855b38440eaa2a78ba0b&format=webp&quality=lossless)
 
 
 ## Vanilla Recipe Edits
@@ -93,7 +107,7 @@ A datapack/Resourcepack built for the server of the same name
 >
 >Armor Trim duplication recipe (Excluding Netherite Upgrade)  
 ![A crafting recipe with only 2 diamonds](https://media.discordapp.net/attachments/1561164544062132324/1561166729827061911/image.png?ex=6b3054d1&is=6b2f0351&hm=637fc43cfba61809e4ac981087d2b3c7259f27521ff6f25b823b3348a2431521&format=webp&quality=lossless)
-
+>
 >Beetroot Soup recipe now only needs 2 Beetroot to craft  
 ![Beetroot Soup to only need 2 Beetroot instead of 6](https://media.discordapp.net/attachments/1561164544062132324/1586236031353487460/image.png?ex=6b3090ec&is=6b2f3f6c&hm=5496e6a3aae6d21fdbab4a98e5fc9a0724afb4bf3abc14ac6a18b12024fbdb1b&format=webp&quality=lossless)
 
@@ -101,11 +115,14 @@ A datapack/Resourcepack built for the server of the same name
 
 >Elytra Types  
 ![enter image description here](https://media.discordapp.net/attachments/1561164544062132324/1561172228861591613/image.png?ex=6b3059f0&is=6b2f0870&hm=2f4708cc5b420e8be69b420bdc67315c7e835bd72669f3b2138c98f443fb9d41&format=webp&quality=lossless&width=514&height=1280)
+>
+>Shield Blocking on a Sword (All Tiers)  
+![enter image desc](https://media.discordapp.net/attachments/1561164544062132324/1586254337917583360/image.png?ex=6b30a1f9&is=6b2f5079&hm=3e4b18533b63ecf7bd56cb5e8b3d570bf4a3ecf0d61e5b7eb4bc88dd0465f46f&format=webp&quality=lossless)
 
 ## Cooking
 >Cooked Carrot, Tropical Fish, Rotten Flesh and Beetroot (Furnace, Campfire, Smoker)  
 ![enter image description here](https://media.discordapp.net/attachments/1561164544062132324/1561175442088660992/image.png?ex=6b305cee&is=6b2f0b6e&hm=b68b616e6e226e1f7552362ff3ba34ab6793392726524afe62dd54013c1ac836&format=webp&quality=lossless)
-
+>
 >Coal Dust From Bark (Furnace, Campfire, Smoker)  
 ![enter image description here](https://media.discordapp.net/attachments/1561164544062132324/1572843520547491910/image.png?ex=6b2ff6ed&is=6b2ea56d&hm=5b76e0cdf5409469647bcf79dc5e0584a9ad4d0971dfe49f2875da008fda2ffb&format=webp&quality=lossless)
 
@@ -120,3 +137,40 @@ A datapack/Resourcepack built for the server of the same name
 ![Potion of Haste (Using an Awkward Potion and a cookie)](https://media.discordapp.net/attachments/1561164544062132324/1561175695881805874/image.png?ex=6b305d2b&is=6b2f0bab&hm=7295093f8820916c354d22c2f62e4552ecea53fb0811c1925bae6813acff27b5&format=webp&quality=lossless)
 
 
+
+# Enchantments
+### Existing Enchantments:
+- Channeling works indifferently of the weather and skylight
+- Frost walker uses normal Ice instead of Frosted Ice
+- Flame, Infinity, Multishot, Piercing, Power, Punch work with both Bows and Crossbows
+### Added Enchantments:
+- Cracking: Works on all types of tools, Cracking breaks down blocks into cracked variants
+- Curse of Brittleness: Works opposite of Unbreaking, dealing extra damage on use or hit
+- Curse of The Sea: Works the opposite way of Luck of the Sea, each level adds -1 to fishing_luck_bonus with a max level of 3, Incompatible with Luck of the Sea
+- Freezing Aspect: Works on Melee weapons, Applies the Freezing effect to the target, exclusive with Fire Aspect
+- Frost: Works on Bows and Crossbows, Applies the Freezing effect to the target, exclusive with Flame
+- Shiftlocation: Works on Chestplates, When standing on a shiftlocatable Block(Bedrock, Obsidian, Crying Obsidian, Reinforced Deepslate) users get a slight boost in speed, upon crouching on said blocks and the users cooldown is ready the user will get transported 1:1 into the nether even if it's unsafe to Shiftlocate
+
+
+# Fishing
+### Skylight is no longer needed for fishing treasure
+- **Added to Treasure Pool**: 
+- Resin Clump
+- Frogspawn
+- **When in Beach Biome**:
+- Turtle Egg
+
+**Added to Junk Pool**:
+- Phantom Membrane
+- **When in Beach Biome**:
+- Turtle Scute
+
+# Custom Conversions
+**Custom Conversion When in Desert Biomes:**
+- Zombies > Husks
+- Skeletons > Parched
+
+**When nearly killed by the wither effect:**
+- Horse > Zombie Horse > Skeleton Horse
+- Camel > Camel Husk
+- Nautilus > Zombie Nautilus
