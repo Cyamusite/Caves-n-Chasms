@@ -14,14 +14,19 @@ Sherd duplication
 
 Coral and Coral Fans to Blocks (Excluding Dead Coral)
 ![Coral and Coral Fans to Blocks (Excluding Dead Coral)](https://media.discordapp.net/attachments/1561164544062132324/1561167121566924931/image.png?ex=6b30552e&is=6b2f03ae&hm=ff901c0e7195c9bd1539aafd9741858b5167b5bcc19f18debba47487750eb000&format=webp&quality=lossless)
+
 Bell
 ![Bell Recipe](https://media.discordapp.net/attachments/1561164544062132324/1561173505842749520/image.png?ex=6b305b20&is=6b2f09a0&hm=00916c5af4db566677fa7fabcf607dd2046bd83a4ce40275ef849e1ce17bb4f4&format=webp&quality=lossless)
+
 Calcite
 ![Calcite Recipe](https://media.discordapp.net/attachments/1561164544062132324/1567632979927371918/image.png?ex=6b301ffb&is=6b2ece7b&hm=3ce392f756a4e659fc955540f738c00d595a6588ece3c7cea99a3deab5076c03&format=webp&quality=lossless)
+
 Blackstone
 ![Blackstone Recipe](https://media.discordapp.net/attachments/1561164544062132324/1586240277222527077/image.png?ex=6b3094e1&is=6b2f4361&hm=f21f10130588e7321ec72d59b5ccfcf583665c5afeb5f0bb19aad2ee71c7944d&format=webp&quality=lossless)
+
 Tuff
 ![Tuff Recipe](https://media.discordapp.net/attachments/1561164544062132324/1586240589228154953/image.png?ex=6b30952b&is=6b2f43ab&hm=e3b41ffc412ef0e1e0912aab9b1b03983869f583b0f49bc732cf095d98ad9845&format=webp&quality=lossless)
+
 ## Custom Items:
 >Rose Gold Ingot
 ![Rose Gold Ingot Recipe](https://media.discordapp.net/attachments/1561164544062132324/1568857599095476345/image.png?ex=6b2ff73f&is=6b2ea5bf&hm=94c5c5a325a7d11db1bd98807e19ad5b62baac41f44a59feb5acb5aafc373561&format=webp&quality=lossless)
