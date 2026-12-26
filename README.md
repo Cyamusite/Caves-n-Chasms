@@ -1,62 +1,87 @@
-# Caves-n-Chasms
-A datapack/Resourcepack built for the server of the same name
-
 
 # Caves-n-Chasms
 A datapack/Resourcepack built for the server of the same name
 
 
 # Crafting
-## New Recipes
-### Existing Items: 
-Sherd duplication
-
+### Existing Items:
+>
+>Sherd duplication  
 ![Sherd duplication](https://media.discordapp.net/attachments/1561164544062132324/1561166903391813672/image.png?ex=6b3054fa&is=6b2f037a&hm=0951b0d3ea797d3084d0d6184944896affae64652c099e3fb638b38a5043e67b&format=webp&quality=lossless)
-
-Coral and Coral Fans to Blocks (Excluding Dead Coral)
-
+>
+>Coral and Coral Fans to Blocks (Excluding Dead Coral)  
 ![Coral and Coral Fans to Blocks (Excluding Dead Coral)](https://media.discordapp.net/attachments/1561164544062132324/1561167121566924931/image.png?ex=6b30552e&is=6b2f03ae&hm=ff901c0e7195c9bd1539aafd9741858b5167b5bcc19f18debba47487750eb000&format=webp&quality=lossless)
-
-Bell
-
+>
+>Bell  
 ![Bell Recipe](https://media.discordapp.net/attachments/1561164544062132324/1561173505842749520/image.png?ex=6b305b20&is=6b2f09a0&hm=00916c5af4db566677fa7fabcf607dd2046bd83a4ce40275ef849e1ce17bb4f4&format=webp&quality=lossless)
-
-Calcite
-
+>
+>Powder Snow Bucket  
+![Powder Snow Bucket Recipe](https://media.discordapp.net/attachments/1561164544062132324/1561174952756121640/image.png?ex=6b305c79&is=6b2f0af9&hm=72db4c4c73d5cb0612388d73a12ac30cc5b6c046fd5917b52d299b86f4bf49b0&format=webp&quality=lossless)
+>
+>Calcite  
 ![Calcite Recipe](https://media.discordapp.net/attachments/1561164544062132324/1567632979927371918/image.png?ex=6b301ffb&is=6b2ece7b&hm=3ce392f756a4e659fc955540f738c00d595a6588ece3c7cea99a3deab5076c03&format=webp&quality=lossless)
-
-Blackstone
-
+>
+>Blackstone  
 ![Blackstone Recipe](https://media.discordapp.net/attachments/1561164544062132324/1586240277222527077/image.png?ex=6b3094e1&is=6b2f4361&hm=f21f10130588e7321ec72d59b5ccfcf583665c5afeb5f0bb19aad2ee71c7944d&format=webp&quality=lossless)
-
-Tuff
-
+>
+>Tuff  
 ![Tuff Recipe](https://media.discordapp.net/attachments/1561164544062132324/1586240589228154953/image.png?ex=6b30952b&is=6b2f43ab&hm=e3b41ffc412ef0e1e0912aab9b1b03983869f583b0f49bc732cf095d98ad9845&format=webp&quality=lossless)
+>
+>Paper From Bark  
+![enter image description here](https://media.discordapp.net/attachments/1561164544062132324/1572842806941057034/image.png?ex=6b2ff643&is=6b2ea4c3&hm=7896aede42b2f00d2e3e1ef366aef64dc3a6f5ec2d0bbd90a0512b6c8b23d925&format=webp&quality=lossless)
+>
+>Sponge from Small Sponge  
+![enter image description here](https://media.discordapp.net/attachments/1561164544062132324/1573137836864045096/image.png?ex=6b306047&is=6b2f0ec7&hm=537d6bfc76893a0350068e73e0d11b32271639831d4c56e62997c405f9c324a6&format=webp&quality=lossless)
 
 ## Custom Items:
->Rose Gold Ingot
+>Stronghold Map  
+![enter image description here](https://media.discordapp.net/attachments/1561164544062132324/1561174454824992840/image.png?ex=6b305c03&is=6b2f0a83&hm=a5138d14e7e0fe88f20ad477bd18c9a64dd2ee4f1afb76510810196687877be7&format=webp&quality=lossless)
 >
->![Rose Gold Ingot Recipe](https://media.discordapp.net/attachments/1561164544062132324/1568857599095476345/image.png?ex=6b2ff73f&is=6b2ea5bf&hm=94c5c5a325a7d11db1bd98807e19ad5b62baac41f44a59feb5acb5aafc373561&format=webp&quality=lossless)
+>Saplings and How to Grow Them! Book  
+![enter image description here](https://media.discordapp.net/attachments/1561164544062132324/1561174718231347390/image.png?ex=6b305c42&is=6b2f0ac2&hm=a8a7b002b221bc031dcf0ec022348fe4bde15ca930eeee474504107cb09241ed&format=webp&quality=lossless)
 >
->Tiered Shears (Wood, Copper, Iron, Gold, Diamond, Netherite)
+>Rose Gold Ingot  
+![Rose Gold Ingot Recipe](https://media.discordapp.net/attachments/1561164544062132324/1568857599095476345/image.png?ex=6b2ff73f&is=6b2ea5bf&hm=94c5c5a325a7d11db1bd98807e19ad5b62baac41f44a59feb5acb5aafc373561&format=webp&quality=lossless)
 >
->![Tiered Shears](https://media.discordapp.net/attachments/1561164544062132324/1561169252428288051/image.png?ex=6b30572a&is=6b2f05aa&hm=6b350f1db59582e98eb2ea1f8e9890a196c42da6645bfdf97c096a733e19f306&format=webp&quality=lossless)
+>Tiered Shears (Wood, Copper, Iron, Gold, Diamond, Netherite)  
+![Tiered Shears](https://media.discordapp.net/attachments/1561164544062132324/1561169252428288051/image.png?ex=6b30572a&is=6b2f05aa&hm=6b350f1db59582e98eb2ea1f8e9890a196c42da6645bfdf97c096a733e19f306&format=webp&quality=lossless)
 >
->Invisible Item Frame and Invisible Glow Item Frame
+>Invisible Item Frame and Invisible Glow Item Frame  
+![Invisible Item Frame](https://media.discordapp.net/attachments/1561164544062132324/1561167658777444392/image.png?ex=6b3055ae&is=6b2f042e&hm=5d3b421cc3f4bbff9b5206f127c14355f3149307bb8905869601a75c92e9e1be&format=webp&quality=lossless)![enter image description here](https://media.discordapp.net/attachments/1561164544062132324/1561167705862836354/image.png?ex=6b3055ba&is=6b2f043a&hm=456983cb8ed1e236e5d68dc0c44976b94479bece4c2bcdec0433cddabb07c060&format=webp&quality=lossless)
 >
->![Invisible Item Frame](https://media.discordapp.net/attachments/1561164544062132324/1561167658777444392/image.png?ex=6b3055ae&is=6b2f042e&hm=5d3b421cc3f4bbff9b5206f127c14355f3149307bb8905869601a75c92e9e1be&format=webp&quality=lossless)![enter image description here](https://media.discordapp.net/attachments/1561164544062132324/1561167705862836354/image.png?ex=6b3055ba&is=6b2f043a&hm=456983cb8ed1e236e5d68dc0c44976b94479bece4c2bcdec0433cddabb07c060&format=webp&quality=lossless)
+>Baby Armor Stand  
+![Baby Armor Stand](https://media.discordapp.net/attachments/1561164544062132324/1561168642102788106/image.png?ex=6b305699&is=6b2f0519&hm=d998cb8b1787d7e908e94cf319dff8cf159ba8acb301bf35c58285061e57c23d&format=webp&quality=lossless)
 >
->Baby Armor Stand
+>Armor Stand with Arms  
+![Armor Stand with Arms](https://media.discordapp.net/attachments/1561164544062132324/1561168689859141782/image.png?ex=6b3056a4&is=6b2f0524&hm=0c3759a86b1d60a0492f3dced0a7620cbaf7266690c6afd4a9eba20c5d7b36a3&format=webp&quality=lossless)
 >
->![Baby Armor Stand](https://media.discordapp.net/attachments/1561164544062132324/1561168642102788106/image.png?ex=6b305699&is=6b2f0519&hm=d998cb8b1787d7e908e94cf319dff8cf159ba8acb301bf35c58285061e57c23d&format=webp&quality=lossless)
+>Baby Armor Stand with Arms  
+![Baby Armor Stand with Arms](https://media.discordapp.net/attachments/1561164544062132324/1561168777444335646/image.png?ex=6b3056b9&is=6b2f0539&hm=06ac0b328050082ea37be4dfece3296b7c1d179f8a8470a164e9a6e275f60d02&format=webp&quality=lossless)
 >
->Armor Stand with Arms
+>Sweet Berry, Chorus Fruit, Fungus, Beetroot and Glow Berry Stews  
+![enter image description here](https://media.discordapp.net/attachments/1561164544062132324/1561174021268181122/image.png?ex=6b305b9b&is=6b2f0a1b&hm=a4032ca86032cce2b33a3f1b3203d6bbcc68b85ea668e8791b4cf9e3aa5f1bfa&format=webp&quality=lossless)
 >
->![Armor Stand with Arms](https://media.discordapp.net/attachments/1561164544062132324/1561168689859141782/image.png?ex=6b3056a4&is=6b2f0524&hm=0c3759a86b1d60a0492f3dced0a7620cbaf7266690c6afd4a9eba20c5d7b36a3&format=webp&quality=lossless)
+>Ice Cubes  
+![Ice turned into Ice Cubes](https://media.discordapp.net/attachments/1561164544062132324/1568866797929635910/image.png?ex=6b2fffd0&is=6b2eae50&hm=7321802d0c89033ed908c72e4c64b9017972aaae31f304b9105a25da5d3668bd&format=webp&quality=lossless)
 >
->Baby Armor Stand with Arms
+>Small Sponge  
+![enter image description here](https://media.discordapp.net/attachments/1561164544062132324/1573137658891477022/image.png?ex=6b30601d&is=6b2f0e9d&hm=a90efdc4cdfa10cb85aa41b9718b08f5e513ee1606db9c9933a16e83025b6994&format=webp&quality=lossless)
 >
->![Baby Armor Stand with Arms](https://media.discordapp.net/attachments/1561164544062132324/1561168777444335646/image.png?ex=6b3056b9&is=6b2f0539&hm=06ac0b328050082ea37be4dfece3296b7c1d179f8a8470a164e9a6e275f60d02&format=webp&quality=lossless)
+>Coal Dust  
+![enter image description here](https://media.discordapp.net/attachments/1561164544062132324/1568871178846740480/image.png?ex=6b3003e5&is=6b2eb265&hm=feea895a24f3891dcf5fd303d99d7d242978d72652460f27e7303a35495200dc&format=webp&quality=lossless)
+>
+>Lapis Armor  
+![Lapis in a chestplate formation](https://media.discordapp.net/attachments/1561164544062132324/1561175102320672878/image.png?ex=6b305c9d&is=6b2f0b1d&hm=e778a67d5ac3024b93edd97059370cd99e214dde6225bf9d5ed7eee750d279f7&format=webp&quality=lossless)
+>
+>Wooden Armor  
+![Wooden Armor crafted from Bark](https://media.discordapp.net/attachments/1561164544062132324/1573159039280480256/image.png?ex=6b307406&is=6b2f2286&hm=e5fbb8e35c17490281f503921e0092d48036c4e3b7c7a65529a7dc97cc1b6452&format=webp&quality=lossless)
+>
+>Glass Armor  
+![Glass Armor Made from Glass Blocks](https://media.discordapp.net/attachments/1561164544062132324/1573177494339850240/image.png?ex=6b2fdc76&is=6b2e8af6&hm=168ca212606bbd9199d4af6e1720385f4990db630c199f678931111beb6107df&format=webp&quality=lossless)
+>
+>Rose Gold Tools  
+![Rose Gold Ingot in place of a vanilla item](https://media.discordapp.net/attachments/1561164544062132324/1568857759451975751/image.png?ex=6b2ff765&is=6b2ea5e5&hm=222a5b965f7fce01121dc13e5a48767861bc0db29479174ca37090fe99fa43db&format=webp&quality=lossless)
+
 
 ## Vanilla Recipe Edits
 
@@ -64,19 +89,34 @@ Tuff
 >- Iron and Copper Chain recipe now gives 16 instead of 1
 >- Iron and Copper Trapdoor recipes now gives 4 instead of 1
 >- Wooden Trapdoor recipe now gives 6 instead of 2
-
->Armor Trim duplication recipe (Excluding Netherite Upgrade)
+>- Dark Prismarine Recipe now gives 2 instead of 1
+>
+>Armor Trim duplication recipe (Excluding Netherite Upgrade)  
 ![A crafting recipe with only 2 diamonds](https://media.discordapp.net/attachments/1561164544062132324/1561166729827061911/image.png?ex=6b3054d1&is=6b2f0351&hm=637fc43cfba61809e4ac981087d2b3c7259f27521ff6f25b823b3348a2431521&format=webp&quality=lossless)
 
->Beetroot Soup recipe now only needs 2 Beetroot to craft
+>Beetroot Soup recipe now only needs 2 Beetroot to craft  
 ![Beetroot Soup to only need 2 Beetroot instead of 6](https://media.discordapp.net/attachments/1561164544062132324/1586236031353487460/image.png?ex=6b3090ec&is=6b2f3f6c&hm=5496e6a3aae6d21fdbab4a98e5fc9a0724afb4bf3abc14ac6a18b12024fbdb1b&format=webp&quality=lossless)
 
 ## Smithing Table
 
->Elytra Types
+>Elytra Types  
 ![enter image description here](https://media.discordapp.net/attachments/1561164544062132324/1561172228861591613/image.png?ex=6b3059f0&is=6b2f0870&hm=2f4708cc5b420e8be69b420bdc67315c7e835bd72669f3b2138c98f443fb9d41&format=webp&quality=lossless&width=514&height=1280)
+
+## Cooking
+>Cooked Carrot, Tropical Fish, Rotten Flesh and Beetroot (Furnace, Campfire, Smoker)  
+![enter image description here](https://media.discordapp.net/attachments/1561164544062132324/1561175442088660992/image.png?ex=6b305cee&is=6b2f0b6e&hm=b68b616e6e226e1f7552362ff3ba34ab6793392726524afe62dd54013c1ac836&format=webp&quality=lossless)
+
+>Coal Dust From Bark (Furnace, Campfire, Smoker)  
+![enter image description here](https://media.discordapp.net/attachments/1561164544062132324/1572843520547491910/image.png?ex=6b2ff6ed&is=6b2ea56d&hm=5b76e0cdf5409469647bcf79dc5e0584a9ad4d0971dfe49f2875da008fda2ffb&format=webp&quality=lossless)
+
 ## Brewing
->Potion of Shrinking (Using an Awkward Potion)
+>Potion of Shrinking (Using an Awkward Potion)  
 ![Potion of Shrinking (Using an Awkward Potion and Brown Mushroom)](https://media.discordapp.net/attachments/1561164544062132324/1561173127570923660/image.png?ex=6b305ac6&is=6b2f0946&hm=d117f82dfe5f8d65989f5bec30d11a9c20c57f69f8215879923d325516500d1c&format=webp&quality=lossless)
-Potion of Growing (Using an Awkward Potion)
+>
+>Potion of Growing (Using an Awkward Potion)  
 ![Potion of Growing (Using an Awkward Potion and Red Mushroom)](https://media.discordapp.net/attachments/1561164544062132324/1561173160395808860/image.png?ex=6b305ace&is=6b2f094e&hm=cffb9fff961702e9042ead1841e598e176feb52c27b4e8ba94b001b7735307e6&format=webp&quality=lossless)
+>
+>Potion of Haste (Using an Awkward Potion)  
+![Potion of Haste (Using an Awkward Potion and a cookie)](https://media.discordapp.net/attachments/1561164544062132324/1561175695881805874/image.png?ex=6b305d2b&is=6b2f0bab&hm=7295093f8820916c354d22c2f62e4552ecea53fb0811c1925bae6813acff27b5&format=webp&quality=lossless)
+
+
