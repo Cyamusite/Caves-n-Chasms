@@ -2,6 +2,36 @@
 # Caves-n-Chasms
 A datapack/Resourcepack built for the server of the same name
 
+
+# WorldGen
+- The overworld now generates only Caves and Chasms, Structures and Biomes Have been tweaked to occupy this new world generation
+- The Nether and End build limits have been expanded to reach from -64 to 384 to match the Overworld along with their generation being expanded vertically
+- The nether to overworld coordinates are now 1-1
+- Deepslate generates from -64 all the way up to 64
+- Phantoms have a chance to spawn in the End
+- Coral, Coral Fans, Seagrass, Sea Pickles and Kelp can be found when bonemealing underwater in Ocean and River Biomes
+
+
+# Structure Info
+If some structures still don't generate as they should, let me know
+- Seed viewers Still work how they should, they just don't show the custom Structures
+- Vanilla Villages have been altered to fit the new generation and now generate around y65-80
+- Custom village types have been added alongside the vanilla ones: Birch Forest, Cherry Grove, Dappled Forest, Dark Forest, Jungle, Mangrove Swamp, Mushroom fields, Pale Garden.
+- Abandoned camps can be found around y32-95
+- Custom Swamp Hut and Woodland mansions generate around y60-75
+- Custom Shipwrecks and Igloos generate around y90-115
+- Wandering Outposts can be found around y-32 through y32
+- Desert and Jungle Pyramids can be found around y20-80
+- Goats are now found in Pillager outposts
+- Polar bears and snowy foxes can now be found in Snowy Villages
+- Wandering Trader and Trader Llama's can now be found in Wandering Outposts
+
+
+# Trading
+- Saplings can be traded from a level 1 farmer villager
+- New Village maps added to a Cartographer Level 2 trades
+
+
 # Crafting
 ### Existing Items:
 >
@@ -174,3 +204,120 @@ A datapack/Resourcepack built for the server of the same name
 - Horse > Zombie Horse > Skeleton Horse
 - Camel > Camel Husk
 - Nautilus > Zombie Nautilus
+
+
+# Item Renames
+**Carved Pumpkin:**
+- Black Cat Ears
+- Goat Horns
+- Black Witch Hat
+- Chef Hat
+- Monocle
+- Pirate Hat
+- Pirate Hat with Eyepatch
+- Sombrero De Charro
+- Sombrero De Guac
+- Sombrero Zapata
+- Sunglasses
+- Sunglasses Down
+- Sunglasses Up
+- Glasses
+- Glasses Down
+- Glasses Up
+- Large Glasses
+- Black Headphones
+- White Headphones
+- Top Hat
+- Top Hat with Monocle
+- Villager Armorer Hat
+- Villager Butcher Hat
+- Villager Cartographer Hat
+- Villager Fisherman Hat
+- Villager Fletcher Hat
+- Villager Librarian Hat
+- Villager Nose
+- Villager Shepherd Hat
+- Villager Straw Hat
+- Villager Weapon Smith Hat
+- Amethyst Crown
+- Desolated Steel Crown
+- Diamond Crown
+- Golden Crown
+- Iron Crown
+- Netherite Crown
+- Midnight Helleborus Sun Hat
+- Spore Blossom Sun Hat
+- Allium Flower Crown
+- Azure Bluet Flower Crown
+- Blue Orchid Flower Crown
+- Cherry Flower Crown
+- Cornflower Crown
+- Dandelion Flower Crown
+- Dead Flower Crown
+- Glow Lichen Crown
+- Grass Crown
+- Lilac Flower Crown
+- Lily of the Valley Flower Crown
+- Orange Tulip Flower Crown
+- Oxeye Daisy Flower Crown
+- Peony Flower Crown
+- Pink Tulip Flower Crown
+- Pitcher Plant Flower Crown
+- Poppy Flower Crown
+- Red Tulip Flower Crown
+- Rose Flower Crown
+- Sculk Vein Crown
+- Sunflower Crown
+- Torchflower Crown
+- White Tulip Flower Crown
+- Wither Rose Flower Crown
+- Acacia Sapling Crown
+- Birch Sapling Crown
+- Cherry Sapling Crown
+- Dark Oak Sapling Crown
+- Jungle Sapling Crown
+- Mangrove Propagule Crown
+- Oak Sapling Crown
+- Spruce Sapling Crown
+- Pale Oak Sapling Crown
+- Brown Mushroom Crown
+- Brown Mushroom Hat
+- Crimson Fungus Crown
+- Crimson Fungus Hat
+- Red Mushroom Crown
+- Red Mushroom Hat
+- Warped Fungus Crown
+- Warped Fungus Hat
+- Reindeer Antlers
+- Santa Hat
+- Monarch Butterfly
+- Male Purple Emporer Butterfly
+
+**Paper Names:**
+- Becca's Cold Wheels
+- Blahaj
+- Rosahaj
+- Lift
+- Starship Model
+- Plush Fox
+- Plush Snowy Fox
+- Plush Raccoon
+- Plush Raccoon Relaxed
+- X Two
+- Closed Book
+- Open Book
+- Trash Bin
+- Mirror 1x1
+- Mirror 1x2
+
+**Leather Horse Armor Names:**
+- Dyable Blahaj
+- Dyable Fedora
+- Dyable Pirate Hat
+- Dyable Pirate Hat with Eyepatch
+- Dyable Goat Horns
+
+**Bundle Names:**
+- Messenger Bag
+- Picnic Basket
+- Picnic Basket Filled
