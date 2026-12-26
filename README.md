@@ -31,6 +31,39 @@ If some structures still don't generate as they should, let me know
 - Saplings can be traded from a level 1 farmer villager
 - New Village maps added to a Cartographer Level 2 trades
 
+# Loot Tables
+### Edited Tables:
+- Desert Pyramid: All Archaeology loot tables combined into a singular desert_pyramid loot table
+- Cracking Edits (too many to list rn)
+- Bastion Treasure: Currently the only way to obtain Shiftlocation.
+- Pillager Outpost: Coast, Vex and Sentry Armor trims added to the table
+- Creeper: Two new Music Discs (Altered Stairwell, Pressure Fields)
+- Elder Guardian (Lowkey, Idr what I changed.)
+- Guardian: Drops Small Sponges
+- Ender Dragon: Drops a Dragon Egg upon death
+- Enderman: When dies from a campfire it drops a music disc
+- Sniffer Digging: Sunflower, Lilac, Rose Bush, Peony
+- Fishing: go to Fishing Info for list
+### Added Tables:
+- Stronghold Map: Generates when Crafting a Stronghold Map
+- Starting Items: Is given upon joining the world for the first time, gives starting supplies
+- Wandering Outpost: Is found in a wandering Outpost, drops logs, flowers and fish
+- Wandering Outpost Head: Is found in a wandering Outpost, Gives head (ayo?) and a small chance for a trident, or mace
+
+
+# Fishing
+### Skylight is no longer needed for fishing treasure
+- **Added to Treasure Pool**: 
+- Resin Clump
+- Frogspawn
+- **When in Beach Biome**:
+- Turtle Egg
+
+**Added to Junk Pool**:
+- Phantom Membrane
+- **When in Beach Biome**:
+- Turtle Scute
+
 
 # Crafting
 ### Existing Items:
@@ -181,19 +214,6 @@ If some structures still don't generate as they should, let me know
 - Frost: Works on Bows and Crossbows, Applies the Freezing effect to the target, exclusive with Flame
 - Shiftlocation: Works on Chestplates, When standing on a shiftlocatable Block(Bedrock, Obsidian, Crying Obsidian, Reinforced Deepslate) users get a slight boost in speed, upon crouching on said blocks and the users cooldown is ready the user will get transported 1:1 into the nether even if it's unsafe to Shiftlocate
 
-
-# Fishing
-### Skylight is no longer needed for fishing treasure
-- **Added to Treasure Pool**: 
-- Resin Clump
-- Frogspawn
-- **When in Beach Biome**:
-- Turtle Egg
-
-**Added to Junk Pool**:
-- Phantom Membrane
-- **When in Beach Biome**:
-- Turtle Scute
 
 # Custom Conversions
 **Custom Conversion When in Desert Biomes:**
