@@ -1,0 +1,601 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "minecraft:custom_name",
+    "cases": [
+	  {
+        "when": "Black Cat Ears",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/black_cat_ears"
+        }
+      },
+      {
+        "when": "Goat Horns",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/goat_horns"
+        }
+      },
+      {
+        "when": "Black Witch Hat",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/black_witch_hat"
+        }
+      },
+      {
+        "when": "Chef Hat",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/chef_hat"
+        }
+      },
+	  {
+        "when": "Monocle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/monocle"
+        }
+      },
+      {
+        "when": "Pirate Hat",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/pirate_hat"
+        }
+      },
+      {
+        "when": "Pirate Hat with Eyepatch",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/pirate_hat_with_villager_weapon_smith_hat"
+        }
+      },
+      {
+        "when": "Sombrero De Charro",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/sombrero_de_charro"
+        }
+      },
+      {
+        "when": "Sombrero De Guac",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/sombrero_de_guac"
+        }
+      },
+      {
+        "when": "Sombrero Zapata",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/sombrero_zapata"
+        }
+      },
+      {
+        "when": "Sunglasses",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/sunglasses"
+        }
+      },
+      {
+        "when": "Sunglasses Down",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/sunglasses_down"
+        }
+      },
+      {
+        "when": "Sunglasses Up",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/sunglasses_up"
+        }
+      },
+      {
+        "when": "Glasses",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/glasses"
+        }
+      },
+      {
+        "when": "Glasses Down",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/glasses_down"
+        }
+      },
+      {
+        "when": "Glasses Up",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/glasses_up"
+        }
+      },
+      {
+        "when": "Large Glasses",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/large_glasses"
+        }
+      },
+      {
+        "when": "Black Headphones",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/black_headphones"
+        }
+      },
+      {
+        "when": "White Headphones",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/white_headphones"
+        }
+      },
+      {
+        "when": "Top Hat",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/top_hat"
+        }
+      },
+      {
+        "when": "Top Hat with Monocle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/top_hat_monocle"
+        }
+      },
+      {
+        "when": "Villager Armorer Hat",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/villager_armorer_hat"
+        }
+      },
+      {
+        "when": "Villager Butcher Hat",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/villager_butcher_hat"
+        }
+      },
+      {
+        "when": "Villager Cartographer Hat",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/villager_cartographer_hat"
+        }
+      },
+      {
+        "when": "Villager Fisherman Hat",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/villager_fisherman_hat"
+        }
+      },
+      {
+        "when": "Villager Fletcher Hat",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/villager_fletcher_hat"
+        }
+      },
+      {
+        "when": "Villager Librarian Hat",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/villager_librarian_hat"
+        }
+      },
+      {
+        "when": "Villager Nose",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/villager_nose"
+        }
+      },
+      {
+        "when": "Villager Shepherd Hat",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/villager_shepherd_hat"
+        }
+      },
+      {
+        "when": "Villager Straw Hat",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/villager_straw_hat"
+        }
+      },
+      {
+        "when": "Villager Weapon Smith Hat",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/villager_weapon_smith_hat"
+        }
+      },
+      {
+        "when": "Amethyst Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/crystal_crowns/amethyst_crown"
+        }
+      },
+      {
+        "when": "Desolated Steel Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/metal_crowns/desolated_steel_crown"
+        }
+      },
+      {
+        "when": "Diamond Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/metal_crowns/diamond_crown"
+        }
+      },
+      {
+        "when": "Golden Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/metal_crowns/golden_crown"
+        }
+      },
+      {
+        "when": "Iron Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/metal_crowns/iron_crown"
+        }
+      },
+      {
+        "when": "Netherite Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/metal_crowns/netherite_crown"
+        }
+      },
+      {
+        "when": "Midnight Helleborus Sun Hat",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/midnight_helleborus_sun_hat"
+        }
+      },
+      {
+        "when": "Spore Blossom Sun Hat",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/spore_blossom_sun_hat"
+        }
+      },
+      {
+        "when": "Allium Flower Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/allium_flower_crown"
+        }
+      },
+      {
+        "when": "Azure Bluet Flower Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/azure_bluet_flower_crown"
+        }
+      },
+      {
+        "when": "Blue Orchid Flower Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/blue_orchid_flower_crown"
+        }
+      },
+      {
+        "when": "Cherry Flower Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/cherry_flower_crown"
+        }
+      },
+      {
+        "when": "Cornflower Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/cornflower_crown"
+        }
+      },
+      {
+        "when": "Dandelion Flower Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/dandelion_flower_crown"
+        }
+      },
+      {
+        "when": "Dead Flower Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/dead_flower_crown"
+        }
+      },
+      {
+        "when": "Glow Lichen Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/glow_lichen_crown"
+        }
+      },
+      {
+        "when": "Grass Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/grass_crown"
+        }
+      },
+      {
+        "when": "Lilac Flower Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/lilac_flower_crown"
+        }
+      },
+      {
+        "when": "Lily of the Valley Flower Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/lily_of_the_valley_flower_crown"
+        }
+      },
+      {
+        "when": "Orange Tulip Flower Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/orange_tulip_flower_crown"
+        }
+      },
+      {
+        "when": "Oxeye Daisy Flower Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/oxeye_daisy_flower_crown"
+        }
+      },
+      {
+        "when": "Peony Flower Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/peony_flower_crown"
+        }
+      },
+      {
+        "when": "Pink Tulip Flower Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/pink_tulip_flower_crown"
+        }
+      },
+      {
+        "when": "Pitcher Plant Flower Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/pitcher_plant_flower_crown"
+        }
+      },
+      {
+        "when": "Poppy Flower Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/poppy_flower_crown"
+        }
+      },
+      {
+        "when": "Red Tulip Flower Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/red_tulip_flower_crown"
+        }
+      },
+      {
+        "when": "Rose Flower Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/rose_flower_crown"
+        }
+      },
+      {
+        "when": "Sculk Vein Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/sculk_vein_crown"
+        }
+      },
+      {
+        "when": "Sunflower Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/sunflower_crown"
+        }
+      },
+      {
+        "when": "Torchflower Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/torchflower_crown"
+        }
+      },
+      {
+        "when": "White Tulip Flower Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/white_tulip_flower_crown"
+        }
+      },
+      {
+        "when": "Wither Rose Flower Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/wither_rose_flower_crown"
+        }
+      },
+      {
+        "when": "Acacia Sapling Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/saplings/acacia_sapling_crown"
+        }
+      },
+      {
+        "when": "Birch Sapling Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/saplings/birch_sapling_crown"
+        }
+      },
+      {
+        "when": "Cherry Sapling Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/saplings/cherry_sapling_crown"
+        }
+      },
+      {
+        "when": "Dark Oak Sapling Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/saplings/dark_oak_sapling_crown"
+        }
+      },
+      {
+        "when": "Jungle Sapling Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/saplings/jungle_sapling_crown"
+        }
+      },
+      {
+        "when": "Mangrove Propagule Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/saplings/mangrove_propagule_crown"
+        }
+      },
+      {
+        "when": "Oak Sapling Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/saplings/oak_sapling_crown"
+        }
+      },
+      {
+        "when": "Spruce Sapling Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/saplings/spruce_sapling_crown"
+        }
+      },
+      {
+        "when": "Pale Oak Sapling Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/flower_crowns/saplings/pale_oak_sapling_crown"
+        }
+      },
+      {
+        "when": "Brown Mushroom Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/mushroom_crowns/brown_mushroom_crown"
+        }
+      },
+      {
+        "when": "Brown Mushroom Hat",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/mushroom_crowns/brown_mushroom_hat"
+        }
+      },
+      {
+        "when": "Crimson Fungus Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/mushroom_crowns/crimson_fungus_crown"
+        }
+      },
+      {
+        "when": "Crimson Fungus Hat",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/mushroom_crowns/crimson_fungus_hat"
+        }
+      },
+      {
+        "when": "Red Mushroom Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/mushroom_crowns/red_mushroom_crown"
+        }
+      },
+      {
+        "when": "Red Mushroom Hat",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/mushroom_crowns/red_mushroom_hat"
+        }
+      },
+      {
+        "when": "Warped Fungus Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/mushroom_crowns/warped_fungus_crown"
+        }
+      },
+      {
+        "when": "Warped Fungus Hat",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/mushroom_crowns/warped_fungus_hat"
+        }
+      },
+      {
+        "when": "Reindeer Antlers",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/winter_hats/reindeer_antlers"
+        }
+      },
+      {
+        "when": "Santa Hat",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/winter_hats/santa_hat"
+        }
+      },
+      {
+        "when": "Monarch Butterfly",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/lepidoptera/monarch_butterfly"
+        }
+      },
+      {
+        "when": "Male Purple Emporer Butterfly",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/lepidoptera/male_purple_emporer_butterfly"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:block/carved_pumpkin"
+    }
+  }
+}

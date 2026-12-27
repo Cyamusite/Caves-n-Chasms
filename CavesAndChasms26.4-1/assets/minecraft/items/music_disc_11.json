@@ -1,0 +1,97 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "minecraft:jukebox_playable",
+    "cases": [
+      {
+        "when": "astral_cave_world:pressure_fields",
+        "model": {
+          "type": "minecraft:model",
+          "model": "astral_cave_world:item/music_disc_pressure_fields"
+        }
+      },
+      {
+        "when": "astral_cave_world:altered_stairwell",
+        "model": {
+          "type": "minecraft:model",
+          "model": "astral_cave_world:item/music_disc_altered_stairwell"
+        }
+      },
+      {
+        "when": "astral_cave_world:imbrued_marble",
+        "model": {
+          "type": "minecraft:model",
+          "model": "astral_cave_world:item/music_disc_imbrued_marble"
+        }
+      },
+      {
+        "when": "astral_cave_world:solar_fall",
+        "model": {
+          "type": "minecraft:model",
+          "model": "astral_cave_world:item/music_disc_solar_fall"
+        }
+      },
+      {
+        "when": "astral_cave_world:song_bird",
+        "model": {
+          "type": "minecraft:model",
+          "model": "astral_cave_world:item/music_disc_song_bird"
+        }
+      },
+      {
+        "when": "astral_cave_world:absent_effect",
+        "model": {
+          "type": "minecraft:model",
+          "model": "astral_cave_world:item/music_disc_absent_effect"
+        }
+      },
+      {
+        "when": "astral_cave_world:accursed",
+        "model": {
+          "type": "minecraft:model",
+          "model": "astral_cave_world:item/music_disc_accursed"
+        }
+      },
+      {
+        "when": "astral_cave_world:heat_death",
+        "model": {
+          "type": "minecraft:model",
+          "model": "astral_cave_world:item/music_disc_heat_death"
+        }
+      },
+      {
+        "when": "astral_cave_world:underground",
+        "model": {
+          "type": "minecraft:model",
+          "model": "astral_cave_world:item/music_disc_underground"
+        }
+      },
+      {
+        "when": "astral_cave_world:pressure_determined",
+        "model": {
+          "type": "minecraft:model",
+          "model": "astral_cave_world:item/music_disc_pressure_determined"
+        }
+      },
+      {
+        "when": "astral_cave_world:hermetic_star",
+        "model": {
+          "type": "minecraft:model",
+          "model": "astral_cave_world:item/music_disc_hermetic_star"
+        }
+      },
+      {
+        "when": "astral_cave_world:poison_system",
+        "model": {
+          "type": "minecraft:model",
+          "model": "astral_cave_world:item/music_disc_poison_system"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/music_disc_11"
+    }
+  }
+}

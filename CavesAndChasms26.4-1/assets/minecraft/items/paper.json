@@ -1,0 +1,111 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "minecraft:custom_name",
+    "cases": [
+	  {
+        "when": "Becca's Cold Wheels",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/plushies_and_toys/beccas_cold_wheels"
+        }
+      },
+	  {
+        "when": "Blahaj",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/plushies_and_toys/blahaj"
+        }
+      },
+	  {
+        "when": "Rosahaj",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/plushies_and_toys/rosahaj"
+        }
+      },
+	  {
+        "when": "Lift",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/plushies_and_toys/lift"
+        }
+      },
+	  {
+        "when": "Starship Model",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/plushies_and_toys/model_starship"
+        }
+      },
+	  {
+        "when": "Plush Fox",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/plushies_and_toys/plush_fox"
+        }
+      },
+	  {
+        "when": "Plush Snowy Fox",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/plushies_and_toys/plush_snowy_fox"
+        }
+      },
+	  {
+        "when": "Plush Raccoon",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/plushies_and_toys/plush_raccoon"
+        }
+      },
+	  {
+        "when": "Plush Raccoon Relaxed",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/plushies_and_toys/plush_raccoon_two"
+        }
+      },
+	  {
+        "when": "X Two",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/plushies_and_toys/x_two"
+        }
+      },
+	  {
+        "when": "Closed Book",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/deco/closed_book"
+        }
+      },
+	  {
+        "when": "Open Book",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/deco/open_book"
+        }
+      },
+	  {
+        "when": "Mirror 1x1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/deco/mirror_1x1"
+        }
+      },
+	  {
+        "when": "Mirror 1x2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/deco/mirror_1x2"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/paper"
+    }
+  }
+}

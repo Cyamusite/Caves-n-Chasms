@@ -1,0 +1,12 @@
+{
+	"enchantment_lore.astral_cave_world:curse_of_the_sea.lore":
+	"A failed version of the accidental enchantment Luck of the Sea.\nCurse of the Sea began as an attempt to enchant a Fishing Rod with Luck of the Sea but ended up with an inverted enchantment instead increasing the frequency of catching fish on a conventional rod. The mark of a Curse has lead some people to believe this enchantment is unstable and unsafe. Despite this, plenty of anglers search out this curse to feed their towns and fill their shops.",
+	"enchantment_lore.astral_cave_world:curse_of_the_sea.description":
+	"Compatible with: Fishing Rods\n\nDecreases rate of treasure loot by (-2×level)%. Also decreases the rate of junk loot and increases the chance of fish loot.",
+	
+	"enchantment_lore.astral_cave_world:shiftlocation.lore":
+	"The first of it's kind to be an exclusive to the Chestplate, When stood on sturdy, Shiftlocatable blocks the enchantment vibrates and causes the user to experience a slight boost in energy. If not careful one could easily end up inside walls and suffocate during the shiftlocating process.",
+	"enchantment_lore.astral_cave_world:shiftlocation.description":
+	"Compatible with: Chestplates\n\nWhen Sneaking on a compatible Shiftlocatable block (Bedrock, Obsidian, Crying Obsidian, Reinforced Deepslate) it will transfer the users location to the other dimension and back."
+
+}

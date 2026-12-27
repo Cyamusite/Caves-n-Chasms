@@ -1,0 +1,6 @@
+{
+  "parent": "deco_cit:block/nature/_cross",
+  "textures": {
+    "cross": "deco_cit:block/nature/gladiolus_black_star"
+  }
+}

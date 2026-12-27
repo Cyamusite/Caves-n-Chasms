@@ -1,0 +1,535 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "on_false": {
+      "type": "minecraft:select",
+      "property": "minecraft:trim_material",
+      "cases": [
+        {
+          "when": "minecraft:quartz",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/bow/bow_quartz_trim"
+          }
+        },
+        {
+          "when": "minecraft:iron",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/bow/bow_iron_trim"
+          }
+        },
+        {
+          "when": "minecraft:netherite",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/bow/bow_netherite_trim"
+          }
+        },
+        {
+          "when": "minecraft:redstone",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/bow/bow_redstone_trim"
+          }
+        },
+        {
+          "when": "minecraft:copper",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/bow/bow_copper_trim"
+          }
+        },
+        {
+          "when": "minecraft:gold",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/bow/bow_gold_trim"
+          }
+        },
+        {
+          "when": "minecraft:emerald",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/bow/bow_emerald_trim"
+          }
+        },
+        {
+          "when": "minecraft:diamond",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/bow/bow_diamond_trim"
+          }
+        },
+        {
+          "when": "minecraft:lapis",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/bow/bow_lapis_trim"
+          }
+        },
+        {
+          "when": "minecraft:amethyst",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/bow/bow_amethyst_trim"
+          }
+        },
+        {
+          "when": "minecraft:resin",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/bow/bow_resin_trim"
+          }
+        },
+        {
+          "when": "enhanced_trim_colors:coal_dust",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/bow/bow_coal_dust_trim"
+          }
+        },
+        {
+          "when": "enhanced_trim_colors:bark",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/bow/bow_bark_trim"
+          }
+        },
+        {
+          "when": "enhanced_trim_colors:turtle_scute",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/bow/bow_turtle_scute_trim"
+          }
+        },
+        {
+          "when": "enhanced_trim_colors:ice",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/bow/bow_ice_trim"
+          }
+        },
+        {
+          "when": "enhanced_trim_colors:chorus",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/bow/bow_chorus_trim"
+          }
+        },
+        {
+          "when": "enhanced_trim_colors:rose_gold",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/bow/bow_rose_gold_trim"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "minecraft:item/bow"
+      }
+    },
+    "on_true": {
+      "type": "minecraft:range_dispatch",
+      "entries": [
+        {
+          "model": {
+            "type": "minecraft:select",
+            "property": "minecraft:trim_material",
+            "cases": [
+              {
+                "when": "minecraft:amethyst",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "more_trims:item/trims/bow/bow_pulling_1_amethyst_trim"
+                }
+              },
+              {
+                "when": "minecraft:copper",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "more_trims:item/trims/bow/bow_pulling_1_copper_trim"
+                }
+              },
+              {
+                "when": "minecraft:diamond",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "more_trims:item/trims/bow/bow_pulling_1_diamond_trim"
+                }
+              },
+              {
+                "when": "minecraft:emerald",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "more_trims:item/trims/bow/bow_pulling_1_emerald_trim"
+                }
+              },
+              {
+                "when": "minecraft:gold",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "more_trims:item/trims/bow/bow_pulling_1_gold_trim"
+                }
+              },
+              {
+                "when": "minecraft:iron",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "more_trims:item/trims/bow/bow_pulling_1_iron_trim"
+                }
+              },
+              {
+                "when": "minecraft:lapis",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "more_trims:item/trims/bow/bow_pulling_1_lapis_trim"
+                }
+              },
+              {
+                "when": "minecraft:netherite",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "more_trims:item/trims/bow/bow_pulling_1_netherite_trim"
+                }
+              },
+              {
+                "when": "minecraft:quartz",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "more_trims:item/trims/bow/bow_pulling_1_quartz_trim"
+                }
+              },
+              {
+                "when": "minecraft:redstone",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "more_trims:item/trims/bow/bow_pulling_1_redstone_trim"
+                }
+              },
+              {
+                "when": "minecraft:resin",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "more_trims:item/trims/bow/bow_pulling_1_resin_trim"
+                }
+              },
+              {
+                "when": "enhanced_trim_colors:coal_dust",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "more_trims:item/trims/bow/bow_pulling_1_coal_dust_trim"
+                }
+              },
+              {
+                "when": "enhanced_trim_colors:bark",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "more_trims:item/trims/bow/bow_pulling_1_bark_trim"
+                }
+              },
+              {
+                "when": "enhanced_trim_colors:turtle_scute",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "more_trims:item/trims/bow/bow_pulling_1_turtle_scute_trim"
+                }
+              },
+              {
+                "when": "enhanced_trim_colors:ice",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "more_trims:item/trims/bow/bow_pulling_1_ice_trim"
+                }
+              },
+              {
+                "when": "enhanced_trim_colors:chorus",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "more_trims:item/trims/bow/bow_pulling_1_chorus_trim"
+                }
+              },
+              {
+                "when": "enhanced_trim_colors:rose_gold",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "more_trims:item/trims/bow/bow_pulling_1_rose_gold_trim"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/bow_pulling_1"
+            }
+          },
+          "threshold": 0.65
+        },
+        {
+          "model": {
+            "type": "minecraft:select",
+            "property": "minecraft:trim_material",
+            "cases": [
+              {
+                "when": "minecraft:amethyst",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "more_trims:item/trims/bow/bow_pulling_2_amethyst_trim"
+                }
+              },
+              {
+                "when": "minecraft:copper",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "more_trims:item/trims/bow/bow_pulling_2_copper_trim"
+                }
+              },
+              {
+                "when": "minecraft:diamond",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "more_trims:item/trims/bow/bow_pulling_2_diamond_trim"
+                }
+              },
+              {
+                "when": "minecraft:emerald",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "more_trims:item/trims/bow/bow_pulling_2_emerald_trim"
+                }
+              },
+              {
+                "when": "minecraft:gold",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "more_trims:item/trims/bow/bow_pulling_2_gold_trim"
+                }
+              },
+              {
+                "when": "minecraft:iron",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "more_trims:item/trims/bow/bow_pulling_2_iron_trim"
+                }
+              },
+              {
+                "when": "minecraft:lapis",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "more_trims:item/trims/bow/bow_pulling_2_lapis_trim"
+                }
+              },
+              {
+                "when": "minecraft:netherite",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "more_trims:item/trims/bow/bow_pulling_2_netherite_trim"
+                }
+              },
+              {
+                "when": "minecraft:quartz",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "more_trims:item/trims/bow/bow_pulling_2_quartz_trim"
+                }
+              },
+              {
+                "when": "minecraft:redstone",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "more_trims:item/trims/bow/bow_pulling_2_redstone_trim"
+                }
+              },
+              {
+                "when": "minecraft:resin",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "more_trims:item/trims/bow/bow_pulling_2_resin_trim"
+                }
+              },
+              {
+                "when": "enhanced_trim_colors:coal_dust",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "more_trims:item/trims/bow/bow_pulling_2_coal_dust_trim"
+                }
+              },
+              {
+                "when": "enhanced_trim_colors:bark",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "more_trims:item/trims/bow/bow_pulling_2_bark_trim"
+                }
+              },
+              {
+                "when": "enhanced_trim_colors:turtle_scute",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "more_trims:item/trims/bow/bow_pulling_2_turtle_scute_trim"
+                }
+              },
+              {
+                "when": "enhanced_trim_colors:ice",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "more_trims:item/trims/bow/bow_pulling_2_ice_trim"
+                }
+              },
+              {
+                "when": "enhanced_trim_colors:chorus",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "more_trims:item/trims/bow/bow_pulling_2_chorus_trim"
+                }
+              },
+              {
+                "when": "enhanced_trim_colors:rose_gold",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "more_trims:item/trims/bow/bow_pulling_2_rose_gold_trim"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/bow_pulling_2"
+            }
+          },
+          "threshold": 0.9
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:select",
+        "property": "minecraft:trim_material",
+        "cases": [
+          {
+          "when": "minecraft:quartz",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/bow/bow_pulling_0_quartz_trim"
+          }
+        },
+        {
+          "when": "minecraft:iron",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/bow/bow_pulling_0_iron_trim"
+          }
+        },
+        {
+          "when": "minecraft:netherite",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/bow/bow_pulling_0_netherite_trim"
+          }
+        },
+        {
+          "when": "minecraft:redstone",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/bow/bow_pulling_0_redstone_trim"
+          }
+        },
+        {
+          "when": "minecraft:copper",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/bow/bow_pulling_0_copper_trim"
+          }
+        },
+        {
+          "when": "minecraft:gold",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/bow/bow_pulling_0_gold_trim"
+          }
+        },
+        {
+          "when": "minecraft:emerald",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/bow/bow_pulling_0_emerald_trim"
+          }
+        },
+        {
+          "when": "minecraft:diamond",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/bow/bow_pulling_0_diamond_trim"
+          }
+        },
+        {
+          "when": "minecraft:lapis",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/bow/bow_pulling_0_lapis_trim"
+          }
+        },
+        {
+          "when": "minecraft:amethyst",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/bow/bow_pulling_0_amethyst_trim"
+          }
+        },
+        {
+          "when": "minecraft:resin",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/bow/bow_pulling_0_resin_trim"
+          }
+        },
+        {
+          "when": "enhanced_trim_colors:coal_dust",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/bow/bow_pulling_0_coal_dust_trim"
+          }
+        },
+        {
+          "when": "enhanced_trim_colors:bark",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/bow/bow_pulling_0_bark_trim"
+          }
+        },
+        {
+          "when": "enhanced_trim_colors:turtle_scute",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/bow/bow_pulling_0_turtle_scute_trim"
+          }
+        },
+        {
+          "when": "enhanced_trim_colors:ice",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/bow/bow_pulling_0_ice_trim"
+          }
+        },
+        {
+          "when": "enhanced_trim_colors:chorus",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/bow/bow_pulling_0_chorus_trim"
+          }
+        },
+        {
+          "when": "enhanced_trim_colors:rose_gold",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/bow/bow_pulling_0_rose_gold_trim"
+          }
+        }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/bow_pulling_0"
+        }
+      },
+      "property": "minecraft:use_duration",
+      "scale": 0.05
+    },
+    "property": "minecraft:using_item"
+  }
+}

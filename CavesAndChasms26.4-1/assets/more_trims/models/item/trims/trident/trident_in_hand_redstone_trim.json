@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/trident_in_hand",
+  "textures": {
+    "layer0": "more_trims:item/sliced/trident_held_sliced",
+    "layer1": "more_trims:trims/items/trident_held_trim_redstone"
+  }
+}

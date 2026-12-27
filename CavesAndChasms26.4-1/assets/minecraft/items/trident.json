@@ -1,0 +1,407 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "cases": [
+      {
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:trim_material",
+          "cases": [
+            {
+              "when": "minecraft:amethyst",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/trident/trident_amethyst_trim"
+              }
+            },
+			{
+              "when": "minecraft:copper",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/trident/trident_copper_trim"
+              }
+            },
+			{
+              "when": "minecraft:diamond",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/trident/trident_diamond_trim"
+              }
+            },
+			{
+              "when": "minecraft:emerald",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/trident/trident_emerald_trim"
+              }
+            },
+			{
+              "when": "minecraft:gold",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/trident/trident_gold_trim"
+              }
+            },
+			{
+              "when": "minecraft:iron",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/trident/trident_iron_trim"
+              }
+            },
+			{
+              "when": "minecraft:lapis",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/trident/trident_lapis_trim"
+              }
+            },
+			{
+              "when": "minecraft:netherite",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/trident/trident_netherite_trim"
+              }
+            },
+			{
+              "when": "minecraft:quartz",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/trident/trident_quartz_trim"
+              }
+            },
+			{
+              "when": "minecraft:redstone",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/trident/trident_redstone_trim"
+              }
+            },
+			{
+              "when": "minecraft:resin",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/trident/trident_resin_trim"
+              }
+            },
+			{
+              "when": "enhanced_trim_colors:coal_dust",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/trident/trident_coal_dust_trim"
+              }
+            },
+			{
+              "when": "enhanced_trim_colors:bark",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/trident/trident_bark_trim"
+              }
+            },
+			{
+              "when": "enhanced_trim_colors:turtle_scute",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/trident/trident_turtle_scute_trim"
+              }
+            },
+			{
+              "when": "enhanced_trim_colors:ice",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/trident/trident_ice_trim"
+              }
+            },
+			{
+              "when": "enhanced_trim_colors:chorus",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/trident/trident_chorus_trim"
+              }
+            },
+			{
+              "when": "enhanced_trim_colors:rose_gold",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/trident/trident_rose_gold_trim"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/trident"
+          }
+        },
+        "when": [
+          "gui",
+          "ground",
+          "fixed",
+          "on_shelf"
+        ]
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:condition",
+      "on_false": {
+        "type": "minecraft:select",
+        "property": "minecraft:trim_material",
+        "cases": [
+          {
+            "when": "minecraft:amethyst",
+            "model": {
+              "type": "minecraft:model",
+              "model": "more_trims:item/trims/trident/trident_in_hand_amethyst_trim"
+            }
+          },
+		  {
+            "when": "minecraft:copper",
+            "model": {
+              "type": "minecraft:model",
+              "model": "more_trims:item/trims/trident/trident_in_hand_copper_trim"
+            }
+          },
+		  {
+            "when": "minecraft:diamond",
+            "model": {
+              "type": "minecraft:model",
+              "model": "more_trims:item/trims/trident/trident_in_hand_diamond_trim"
+            }
+          },
+		  {
+            "when": "minecraft:emerald",
+            "model": {
+              "type": "minecraft:model",
+              "model": "more_trims:item/trims/trident/trident_in_hand_emerald_trim"
+            }
+          },
+		  {
+            "when": "minecraft:gold",
+            "model": {
+              "type": "minecraft:model",
+              "model": "more_trims:item/trims/trident/trident_in_hand_gold_trim"
+            }
+          },
+		  {
+            "when": "minecraft:iron",
+            "model": {
+              "type": "minecraft:model",
+              "model": "more_trims:item/trims/trident/trident_in_hand_iron_trim"
+            }
+          },
+		  {
+            "when": "minecraft:lapis",
+            "model": {
+              "type": "minecraft:model",
+              "model": "more_trims:item/trims/trident/trident_in_hand_lapis_trim"
+            }
+          },
+		  {
+            "when": "minecraft:netherite",
+            "model": {
+              "type": "minecraft:model",
+              "model": "more_trims:item/trims/trident/trident_in_hand_netherite_trim"
+            }
+          },
+		  {
+            "when": "minecraft:quartz",
+            "model": {
+              "type": "minecraft:model",
+              "model": "more_trims:item/trims/trident/trident_in_hand_quartz_trim"
+            }
+          },
+		  {
+            "when": "minecraft:redstone",
+            "model": {
+              "type": "minecraft:model",
+              "model": "more_trims:item/trims/trident/trident_in_hand_redstone_trim"
+            }
+          },
+		  {
+            "when": "minecraft:resin",
+            "model": {
+              "type": "minecraft:model",
+              "model": "more_trims:item/trims/trident/trident_in_hand_resin_trim"
+            }
+          },
+		  {
+            "when": "enhanced_trim_colors:coal_dust",
+            "model": {
+              "type": "minecraft:model",
+              "model": "more_trims:item/trims/trident/trident_in_hand_coal_dust_trim"
+            }
+          },
+		  {
+            "when": "enhanced_trim_colors:bark",
+            "model": {
+              "type": "minecraft:model",
+              "model": "more_trims:item/trims/trident/trident_in_hand_bark_trim"
+            }
+          },
+		  {
+            "when": "enhanced_trim_colors:turtle_scute",
+            "model": {
+              "type": "minecraft:model",
+              "model": "more_trims:item/trims/trident/trident_in_hand_turtle_scute_trim"
+            }
+          },
+		  {
+            "when": "enhanced_trim_colors:ice",
+            "model": {
+              "type": "minecraft:model",
+              "model": "more_trims:item/trims/trident/trident_in_hand_ice_trim"
+            }
+          },
+		  {
+            "when": "enhanced_trim_colors:chorus",
+            "model": {
+              "type": "minecraft:model",
+              "model": "more_trims:item/trims/trident/trident_in_hand_chorus_trim"
+            }
+          },
+		  {
+            "when": "enhanced_trim_colors:rose_gold",
+            "model": {
+              "type": "minecraft:model",
+              "model": "more_trims:item/trims/trident/trident_in_hand_rose_gold_trim"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/trident_in_hand"
+        }
+      },
+      "on_true": {
+        "type": "minecraft:select",
+        "property": "minecraft:trim_material",
+        "cases": [
+          {
+            "when": "minecraft:amethyst",
+            "model": {
+              "type": "minecraft:model",
+              "model": "more_trims:item/trims/trident/trident_throwing_amethyst_trim"
+            }
+          },
+		  {
+            "when": "minecraft:copper",
+            "model": {
+              "type": "minecraft:model",
+              "model": "more_trims:item/trims/trident/trident_throwing_copper_trim"
+            }
+          },
+		  {
+            "when": "minecraft:diamond",
+            "model": {
+              "type": "minecraft:model",
+              "model": "more_trims:item/trims/trident/trident_throwing_diamond_trim"
+            }
+          },
+		  {
+            "when": "minecraft:emerald",
+            "model": {
+              "type": "minecraft:model",
+              "model": "more_trims:item/trims/trident/trident_throwing_emerald_trim"
+            }
+          },
+		  {
+            "when": "minecraft:gold",
+            "model": {
+              "type": "minecraft:model",
+              "model": "more_trims:item/trims/trident/trident_throwing_gold_trim"
+            }
+          },
+		  {
+            "when": "minecraft:iron",
+            "model": {
+              "type": "minecraft:model",
+              "model": "more_trims:item/trims/trident/trident_throwing_iron_trim"
+            }
+          },
+		  {
+            "when": "minecraft:lapis",
+            "model": {
+              "type": "minecraft:model",
+              "model": "more_trims:item/trims/trident/trident_throwing_lapis_trim"
+            }
+          },
+		  {
+            "when": "minecraft:netherite",
+            "model": {
+              "type": "minecraft:model",
+              "model": "more_trims:item/trims/trident/trident_throwing_netherite_trim"
+            }
+          },
+		  {
+            "when": "minecraft:quartz",
+            "model": {
+              "type": "minecraft:model",
+              "model": "more_trims:item/trims/trident/trident_throwing_quartz_trim"
+            }
+          },
+		  {
+            "when": "minecraft:redstone",
+            "model": {
+              "type": "minecraft:model",
+              "model": "more_trims:item/trims/trident/trident_throwing_redstone_trim"
+            }
+          },
+		  {
+            "when": "minecraft:resin",
+            "model": {
+              "type": "minecraft:model",
+              "model": "more_trims:item/trims/trident/trident_throwing_resin_trim"
+            }
+          },
+		  {
+            "when": "enhanced_trim_colors:coal_dust",
+            "model": {
+              "type": "minecraft:model",
+              "model": "more_trims:item/trims/trident/trident_throwing_coal_dust_trim"
+            }
+          },
+		  {
+            "when": "enhanced_trim_colors:bark",
+            "model": {
+              "type": "minecraft:model",
+              "model": "more_trims:item/trims/trident/trident_throwing_bark_trim"
+            }
+          },
+		  {
+            "when": "enhanced_trim_colors:turtle_scute",
+            "model": {
+              "type": "minecraft:model",
+              "model": "more_trims:item/trims/trident/trident_throwing_turtle_scute_trim"
+            }
+          },
+		  {
+            "when": "enhanced_trim_colors:ice",
+            "model": {
+              "type": "minecraft:model",
+              "model": "more_trims:item/trims/trident/trident_throwing_ice_trim"
+            }
+          },
+		  {
+            "when": "enhanced_trim_colors:chorus",
+            "model": {
+              "type": "minecraft:model",
+              "model": "more_trims:item/trims/trident/trident_throwing_chorus_trim"
+            }
+          },
+		  {
+            "when": "enhanced_trim_colors:rose_gold",
+            "model": {
+              "type": "minecraft:model",
+              "model": "more_trims:item/trims/trident/trident_throwing_rose_gold_trim"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/trident_throwing"
+        }
+      },
+      "property": "minecraft:using_item"
+    },
+    "property": "minecraft:display_context"
+  }
+}

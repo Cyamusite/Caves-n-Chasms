@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/handheld_rod",
+  "textures": {
+    "layer0": "more_trims:item/sliced/fishing_rod_cast_sliced",
+    "layer1": "more_trims:trims/items/fishing_rod_trim_copper"
+  }
+}

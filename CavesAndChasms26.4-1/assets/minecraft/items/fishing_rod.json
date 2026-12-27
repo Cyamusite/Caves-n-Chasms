@@ -1,0 +1,264 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "on_false": {
+      "type": "minecraft:select",
+      "property": "minecraft:trim_material",
+      "cases": [
+        {
+          "when": "minecraft:amethyst",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/fishing_rod/fishing_rod_amethyst_trim"
+          }
+        },
+        {
+          "when": "minecraft:copper",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/fishing_rod/fishing_rod_copper_trim"
+          }
+        },
+        {
+          "when": "minecraft:diamond",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/fishing_rod/fishing_rod_diamond_trim"
+          }
+        },
+        {
+          "when": "minecraft:emerald",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/fishing_rod/fishing_rod_emerald_trim"
+          }
+        },
+        {
+          "when": "minecraft:gold",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/fishing_rod/fishing_rod_gold_trim"
+          }
+        },
+        {
+          "when": "minecraft:iron",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/fishing_rod/fishing_rod_iron_trim"
+          }
+        },
+        {
+          "when": "minecraft:lapis",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/fishing_rod/fishing_rod_lapis_trim"
+          }
+        },
+        {
+          "when": "minecraft:netherite",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/fishing_rod/fishing_rod_netherite_trim"
+          }
+        },
+        {
+          "when": "minecraft:quartz",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/fishing_rod/fishing_rod_quartz_trim"
+          }
+        },
+        {
+          "when": "minecraft:redstone",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/fishing_rod/fishing_rod_redstone_trim"
+          }
+        },
+        {
+          "when": "minecraft:resin",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/fishing_rod/fishing_rod_resin_trim"
+          }
+        },
+        {
+          "when": "enhanced_trim_colors:coal_dust",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/fishing_rod/fishing_rod_coal_dust_trim"
+          }
+        },
+        {
+          "when": "enhanced_trim_colors:bark",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/fishing_rod/fishing_rod_bark_trim"
+          }
+        },
+        {
+          "when": "enhanced_trim_colors:turtle_scute",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/fishing_rod/fishing_rod_turtle_scute_trim"
+          }
+        },
+        {
+          "when": "enhanced_trim_colors:ice",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/fishing_rod/fishing_rod_ice_trim"
+          }
+        },
+        {
+          "when": "enhanced_trim_colors:chorus",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/fishing_rod/fishing_rod_chorus_trim"
+          }
+        },
+        {
+          "when": "enhanced_trim_colors:rose_gold",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/fishing_rod/fishing_rod_rose_gold_trim"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "minecraft:item/fishing_rod"
+      }
+    },
+    "on_true": {
+      "type": "minecraft:select",
+      "property": "minecraft:trim_material",
+      "cases": [
+        {
+          "when": "minecraft:amethyst",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/fishing_rod/fishing_rod_cast_amethyst_trim"
+          }
+        },
+        {
+          "when": "minecraft:copper",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/fishing_rod/fishing_rod_cast_copper_trim"
+          }
+        },
+        {
+          "when": "minecraft:diamond",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/fishing_rod/fishing_rod_cast_diamond_trim"
+          }
+        },
+        {
+          "when": "minecraft:emerald",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/fishing_rod/fishing_rod_cast_emerald_trim"
+          }
+        },
+        {
+          "when": "minecraft:gold",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/fishing_rod/fishing_rod_cast_gold_trim"
+          }
+        },
+        {
+          "when": "minecraft:iron",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/fishing_rod/fishing_rod_cast_iron_trim"
+          }
+        },
+        {
+          "when": "minecraft:lapis",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/fishing_rod/fishing_rod_cast_lapis_trim"
+          }
+        },
+        {
+          "when": "minecraft:netherite",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/fishing_rod/fishing_rod_cast_netherite_trim"
+          }
+        },
+        {
+          "when": "minecraft:quartz",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/fishing_rod/fishing_rod_cast_quartz_trim"
+          }
+        },
+        {
+          "when": "minecraft:redstone",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/fishing_rod/fishing_rod_cast_redstone_trim"
+          }
+        },
+        {
+          "when": "minecraft:resin",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/fishing_rod/fishing_rod_cast_resin_trim"
+          }
+        },
+        {
+          "when": "enhanced_trim_colors:coal_dust",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/fishing_rod/fishing_rod_cast_coal_dust_trim"
+          }
+        },
+        {
+          "when": "enhanced_trim_colors:bark",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/fishing_rod/fishing_rod_cast_bark_trim"
+          }
+        },
+        {
+          "when": "enhanced_trim_colors:turtle_scute",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/fishing_rod/fishing_rod_cast_turtle_scute_trim"
+          }
+        },
+        {
+          "when": "enhanced_trim_colors:ice",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/fishing_rod/fishing_rod_cast_ice_trim"
+          }
+        },
+        {
+          "when": "enhanced_trim_colors:chorus",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/fishing_rod/fishing_rod_cast_chorus_trim"
+          }
+        },
+        {
+          "when": "enhanced_trim_colors:rose_gold",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/fishing_rod/fishing_rod_cast_rose_gold_trim"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "minecraft:item/fishing_rod_cast"
+      }
+    },
+    "property": "minecraft:fishing_rod/cast"
+  }
+}

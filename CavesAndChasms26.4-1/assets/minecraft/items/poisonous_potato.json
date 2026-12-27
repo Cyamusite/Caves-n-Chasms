@@ -1,0 +1,41 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "minecraft:item_name",
+    "cases": [
+      {
+        "when": "Cooked Rotten Flesh",
+        "model": {
+          "type": "minecraft:model",
+          "model": "astral_cave_world:item/cooked_rotten_flesh"
+        }
+      },
+	  {
+        "when": "Cooked Carrot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "astral_cave_world:item/cooked_carrot"
+        }
+      },
+	  {
+        "when": "Cooked Beetroot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "astral_cave_world:item/cooked_beetroot"
+        }
+      },
+	  {
+        "when": "Cooked Tropical Fish",
+        "model": {
+          "type": "minecraft:model",
+          "model": "astral_cave_world:item/cooked_tropical_fish"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/poisonous_potato"
+    }
+  }
+}

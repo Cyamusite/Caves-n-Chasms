@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/crossbow",
+  "textures": {
+    "layer0": "more_trims:item/sliced/crossbow_arrow_sliced",
+    "layer1": "more_trims:trims/items/crossbow_trim_rose_gold"
+  }
+}

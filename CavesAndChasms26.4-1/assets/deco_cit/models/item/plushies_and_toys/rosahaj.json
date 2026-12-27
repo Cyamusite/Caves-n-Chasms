@@ -1,0 +1,6 @@
+{
+  "parent": "deco_cit:item/plushies_and_toys/blahaj",
+  "textures": {
+    "0": "deco_cit:item/plushies_and_toys/rosahaj"
+  }
+}

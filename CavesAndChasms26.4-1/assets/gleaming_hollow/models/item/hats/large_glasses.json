@@ -1,0 +1,6 @@
+{
+  "parent": "gleaming_hollow:item/hats/_parent_models/face_cube",
+  "textures": {
+    "1": "gleaming_hollow:item/hats/large_glasses"
+  }
+}

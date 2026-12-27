@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "more_trims:item/sliced/wooden_spear_sliced",
+    "layer1": "more_trims:trims/items/spear_trim_turtle_scute"
+  }
+}

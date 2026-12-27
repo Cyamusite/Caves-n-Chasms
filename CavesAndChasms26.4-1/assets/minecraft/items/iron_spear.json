@@ -1,0 +1,275 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "cases": [
+      {
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:trim_material",
+          "cases": [
+            {
+              "when": "minecraft:amethyst",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/spear/iron_spear_amethyst_trim"
+              }
+            },
+			{
+              "when": "minecraft:copper",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/spear/iron_spear_copper_trim"
+              }
+            },
+			{
+              "when": "minecraft:diamond",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/spear/iron_spear_diamond_trim"
+              }
+            },
+			{
+              "when": "minecraft:emerald",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/spear/iron_spear_emerald_trim"
+              }
+            },
+			{
+              "when": "minecraft:iron",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/spear/iron_spear_iron_trim"
+              }
+            },
+			{
+              "when": "minecraft:gold",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/spear/iron_spear_gold_trim"
+              }
+            },
+			{
+              "when": "minecraft:lapis",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/spear/iron_spear_lapis_trim"
+              }
+            },
+			{
+              "when": "minecraft:netherite",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/spear/iron_spear_netherite_trim"
+              }
+            },
+			{
+              "when": "minecraft:quartz",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/spear/iron_spear_quartz_trim"
+              }
+            },
+			{
+              "when": "minecraft:redstone",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/spear/iron_spear_redstone_trim"
+              }
+            },
+			{
+              "when": "minecraft:resin",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/spear/iron_spear_resin_trim"
+              }
+            },
+			{
+              "when": "enhanced_trim_colors:coal_dust",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/spear/iron_spear_coal_dust_trim"
+              }
+            },
+			{
+              "when": "enhanced_trim_colors:bark",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/spear/iron_spear_bark_trim"
+              }
+            },
+			{
+              "when": "enhanced_trim_colors:turtle_scute",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/spear/iron_spear_turtle_scute_trim"
+              }
+            },
+			{
+              "when": "enhanced_trim_colors:ice",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/spear/iron_spear_ice_trim"
+              }
+            },
+			{
+              "when": "enhanced_trim_colors:chorus",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/spear/iron_spear_chorus_trim"
+              }
+            },
+			{
+              "when": "enhanced_trim_colors:rose_gold",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/spear/iron_spear_rose_gold_trim"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/iron_spear"
+          }
+        },
+        "when": [
+          "gui",
+          "ground",
+          "fixed",
+          "on_shelf"
+        ]
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "minecraft:trim_material",
+      "cases": [
+        {
+          "when": "minecraft:amethyst",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/spear_in_hand/iron_spear_in_hand_amethyst_trim"
+          }
+        },
+		{
+          "when": "minecraft:copper",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/spear_in_hand/iron_spear_in_hand_copper_trim"
+          }
+        },
+		{
+          "when": "minecraft:diamond",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/spear_in_hand/iron_spear_in_hand_diamond_trim"
+          }
+        },
+		{
+          "when": "minecraft:emerald",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/spear_in_hand/iron_spear_in_hand_emerald_trim"
+          }
+        },
+		{
+          "when": "minecraft:iron",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/spear_in_hand/iron_spear_in_hand_iron_trim"
+          }
+        },
+		{
+          "when": "minecraft:gold",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/spear_in_hand/iron_spear_in_hand_gold_trim"
+          }
+        },
+		{
+          "when": "minecraft:lapis",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/spear_in_hand/iron_spear_in_hand_lapis_trim"
+          }
+        },
+		{
+          "when": "minecraft:netherite",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/spear_in_hand/iron_spear_in_hand_netherite_trim"
+          }
+        },
+		{
+          "when": "minecraft:quartz",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/spear_in_hand/iron_spear_in_hand_quartz_trim"
+          }
+        },
+		{
+          "when": "minecraft:redstone",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/spear_in_hand/iron_spear_in_hand_redstone_trim"
+          }
+        },
+		{
+          "when": "minecraft:resin",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/spear_in_hand/iron_spear_in_hand_resin_trim"
+          }
+        },
+		{
+          "when": "enhanced_trim_colors:coal_dust",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/spear_in_hand/iron_spear_in_hand_coal_dust_trim"
+          }
+        },
+		{
+          "when": "enhanced_trim_colors:bark",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/spear_in_hand/iron_spear_in_hand_bark_trim"
+          }
+        },
+		{
+          "when": "enhanced_trim_colors:turtle_scute",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/spear_in_hand/iron_spear_in_hand_turtle_scute_trim"
+          }
+        },
+		{
+          "when": "enhanced_trim_colors:ice",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/spear_in_hand/iron_spear_in_hand_ice_trim"
+          }
+        },
+		{
+          "when": "enhanced_trim_colors:chorus",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/spear_in_hand/iron_spear_in_hand_chorus_trim"
+          }
+        },
+		{
+          "when": "enhanced_trim_colors:rose_gold",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/spear_in_hand/iron_spear_in_hand_rose_gold_trim"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "minecraft:item/iron_spear_in_hand"
+      }
+    },
+    "property": "minecraft:display_context"
+  },
+  "swap_animation_scale": 1.95
+}

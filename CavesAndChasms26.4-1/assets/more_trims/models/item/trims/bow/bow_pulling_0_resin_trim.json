@@ -1,0 +1,7 @@
+{
+  "parent": "more_trims:item/bow",
+  "textures": {
+    "layer0": "more_trims:item/sliced/bow_pulling_0_sliced",
+    "layer1": "more_trims:trims/items/bow_pulling_0_trim_resin"
+  }
+}

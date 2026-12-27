@@ -1,0 +1,96 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "minecraft:custom_name",
+    "cases": [
+      {
+        "when": "Dyable Blahaj",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/plushies_and_toys/dyable_blahaj",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }]}
+      },
+	  {
+        "when": "Dyable Fedora",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/dyable/dyable_fedora",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }]}
+      },
+	  {
+        "when": "Dyable Pirate Hat",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/dyable/dyable_pirate_hat",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }]}
+      },
+	  {
+        "when": "Dyable Pirate Hat with Eyepatch",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/dyable/dyable_pirate_hat_with_villager_weapon_smith_hat",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }]}
+      },
+	  {
+        "when": "Dyable Headphones",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/dyable/dyable_headphones",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }]}
+      },
+	  {
+        "when": "Dyable Goat Horns",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/dyable/dyable_goat_horns",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }]}
+      },
+	  {
+        "when": "Dyable Witch Hat",
+        "model": {
+          "type": "minecraft:model",
+          "model": "gleaming_hollow:item/hats/dyable/dyable_witch_hat",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }]}
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/leather_horse_armor",
+      "tints": [
+        {
+          "type": "minecraft:dye",
+          "default": -6265536
+        }
+      ]
+    }
+  }
+}

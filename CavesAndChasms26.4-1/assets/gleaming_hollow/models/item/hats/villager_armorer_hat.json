@@ -1,0 +1,75 @@
+{
+	"credit": "Made with Blockbench",
+	"texture_size": [64, 64],
+	"textures": {
+		"0": "gleaming_hollow:item/entity/villager/profession/armorer",
+		"particle": "gleaming_hollow:item/entity/villager/profession/armorer"
+	},
+	"elements": [
+		{
+			"from": [3.5, 9, 3.5],
+			"to": [12.5, 15, 12.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [12, 9.5, 12]},
+			"faces": {
+				"north": {"uv": [10, 2, 12, 3.25], "texture": "#0"},
+				"east": {"uv": [8, 2, 10, 3.25], "texture": "#0"},
+				"south": {"uv": [14, 2, 16, 3.25], "texture": "#0"},
+				"west": {"uv": [12, 2, 14, 3.25], "texture": "#0"},
+				"up": {"uv": [10, 0, 12, 2], "rotation": 180, "texture": "#0"},
+				"down": {"uv": [10, 3, 12, 5], "rotation": 180, "texture": "#0"}
+			}
+		},
+		{
+			"from": [12.51, 9.01, 3.51],
+			"to": [3.49, 14.99, 12.49],
+			"rotation": {"angle": 0, "axis": "y", "origin": [21, 9.5, 12]},
+			"faces": {
+				"north": {"uv": [10, 2, 12, 3.25], "texture": "#0"},
+				"east": {"uv": [8, 2, 10, 3.25], "texture": "#0"},
+				"south": {"uv": [14, 2, 16, 3.25], "texture": "#0"},
+				"west": {"uv": [12, 2, 14, 3.25], "texture": "#0"},
+				"up": {"uv": [10, 0, 12, 2], "rotation": 180, "texture": "#0"},
+				"down": {"uv": [10, 3, 12, 5], "rotation": 180, "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [110, 0, 0],
+			"translation": [0, -1.75, -5],
+			"scale": [0.8, 0.8, 0.8]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [110, 0, 0],
+			"translation": [0, -1.75, -5],
+			"scale": [0.8, 0.8, 0.8]
+		},
+		"firstperson_righthand": {
+			"rotation": [110, 0, 0],
+			"translation": [0, -1.75, -5],
+			"scale": [0.8, 0.8, 0.8]
+		},
+		"firstperson_lefthand": {
+			"rotation": [110, 0, 0],
+			"translation": [0, -1.75, -5],
+			"scale": [0.8, 0.8, 0.8]
+		},
+		"ground": {
+			"translation": [0, -2.5, 0]
+		},
+		"gui": {
+			"rotation": [27, 164, 0],
+			"translation": [0, -3, 0],
+			"scale": [1.35, 1.35, 1.35]
+		},
+		"head": {
+			"translation": [0, -9.6, 0],
+			"scale": [1.65, 1.65, 1.65]
+		},
+		"fixed": {
+			"rotation": [-71, 0, 0],
+			"translation": [0, 0, 4.75],
+			"scale": [2.01, 2.01, 2.01]
+		}
+	}
+}

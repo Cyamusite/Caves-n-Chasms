@@ -1,0 +1,33 @@
+{
+	"parent": "minecraft:item/generated",
+	"textures": {
+		"layer0": "item/trident_held"
+	},
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [9, 70, 40],
+			"translation": [0, -3.75, 1.25],
+			"scale": [1.7, 1.7, 0.85]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [9, -110, -40],
+			"translation": [0, -3.75, 1.5],
+			"scale": [1.7, 1.7, 0.85]
+		},
+		"firstperson_righthand": {
+			"rotation": [35, 90, -8],
+			"translation": [6, -2, -1],
+			"scale": [1.36, 1.36, 0.68]
+		},
+		"firstperson_lefthand": {
+			"rotation": [36, -90, 8],
+			"translation": [6, -2, -1],
+			"scale": [1.36, 1.36, 0.68]
+		},
+		"head": {
+			"rotation": [-145, 90, 0],
+			"translation": [0, 25.5, -3.75],
+			"scale": [2.5, 2.5, 1.2]
+		}
+	}
+}

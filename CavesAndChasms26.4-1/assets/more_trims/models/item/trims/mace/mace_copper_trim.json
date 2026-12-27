@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/handheld_mace",
+  "textures": {
+    "layer0": "more_trims:item/sliced/mace_sliced",
+    "layer1": "more_trims:trims/items/mace_trim_copper"
+  }
+}

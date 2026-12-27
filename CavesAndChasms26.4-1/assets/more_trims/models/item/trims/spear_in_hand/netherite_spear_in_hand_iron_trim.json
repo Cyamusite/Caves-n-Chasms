@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/spear_in_hand",
+  "textures": {
+    "layer0": "more_trims:item/sliced/netherite_spear_in_hand_sliced",
+    "layer1": "more_trims:trims/items/spear_in_hand_trim_iron"
+  }
+}

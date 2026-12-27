@@ -1,0 +1,82 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made with Blockbench",
+	"texture_size": [32, 32],
+	"textures": {
+		"0": "gleaming_hollow:item/hats/winter_hats/reindeer_antlers",
+		"particle": "gleaming_hollow:item/hats/winter_hats/reindeer_antlers"
+	},
+	"elements": [
+		{
+			"from": [3.7, 3.7, 3.7],
+			"to": [12.3, 12.3, 12.3],
+			"rotation": {"angle": 0, "axis": "y", "origin": [4, 4, 4]},
+			"faces": {
+				"north": {"uv": [4, 4, 8, 8], "texture": "#0"},
+				"east": {"uv": [0, 4, 4, 8], "texture": "#0"},
+				"south": {"uv": [12, 4, 16, 8], "texture": "#0"},
+				"west": {"uv": [8, 4, 12, 8], "texture": "#0"},
+				"up": {"uv": [8, 4, 4, 0], "texture": "#0"},
+				"down": {"uv": [12, 0, 8, 4], "texture": "#0"}
+			}
+		},
+		{
+			"from": [3.75, 12.25, 3.75],
+			"to": [12.25, 3.75, 12.25],
+			"rotation": {"angle": 0, "axis": "z", "origin": [12, 3.5, 4]},
+			"faces": {
+				"north": {"uv": [4, 4, 8, 8], "rotation": 180, "texture": "#0"},
+				"east": {"uv": [8, 4, 12, 8], "rotation": 180, "texture": "#0"},
+				"south": {"uv": [12, 4, 16, 8], "rotation": 180, "texture": "#0"},
+				"west": {"uv": [0, 4, 4, 8], "rotation": 180, "texture": "#0"},
+				"up": {"uv": [12, 0, 8, 4], "rotation": 180, "texture": "#0"},
+				"down": {"uv": [8, 4, 4, 0], "rotation": 180, "texture": "#0"}
+			}
+		},
+		{
+			"from": [-0.5, 8, 8],
+			"to": [16.5, 25, 8.25],
+			"rotation": {"angle": 0, "axis": "y", "origin": [4, 8.5, 4.5]},
+			"faces": {
+				"north": {"uv": [0, 8, 8, 16], "texture": "#0"},
+				"south": {"uv": [8, 8, 16, 16], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [54, 0, 0],
+			"translation": [0, -3.75, -3.5]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [54, 0, 0],
+			"translation": [0, -3.75, -3.5]
+		},
+		"firstperson_righthand": {
+			"rotation": [-16, 176, 0],
+			"translation": [0, -3.25, 0],
+			"scale": [0.58, 0.58, 0.58]
+		},
+		"firstperson_lefthand": {
+			"rotation": [-16, 176, 0],
+			"translation": [0, -3.25, 0],
+			"scale": [0.58, 0.58, 0.58]
+		},
+		"ground": {
+			"rotation": [90, 0, 0],
+			"translation": [0, -2.25, -4.5]
+		},
+		"gui": {
+			"rotation": [18, 155, 0],
+			"translation": [0, -5.25, 0],
+			"scale": [0.89, 0.89, 0.89]
+		},
+		"head": {
+			"scale": [1.6, 1.6, 1.6]
+		},
+		"fixed": {
+			"translation": [0, -12, -2],
+			"scale": [2, 2, 2]
+		}
+	}
+}

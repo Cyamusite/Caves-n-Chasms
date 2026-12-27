@@ -1,0 +1,930 @@
+{
+  "model": {
+    "property": "minecraft:component",
+    "type": "minecraft:select",
+    "component": "minecraft:max_damage",
+    "cases": [
+      {
+        "when": 59,
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:trim_material",
+          "cases": [
+            {
+              "when": "minecraft:amethyst",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/wooden_shears_amethyst_trim"
+              }
+            },
+            {
+              "when": "minecraft:copper",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/wooden_shears_copper_trim"
+              }
+            },
+            {
+              "when": "minecraft:diamond",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/wooden_shears_diamond_trim"
+              }
+            },
+            {
+              "when": "minecraft:emerald",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/wooden_shears_emerald_trim"
+              }
+            },
+            {
+              "when": "minecraft:gold",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/wooden_shears_gold_trim"
+              }
+            },
+            {
+              "when": "minecraft:iron",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/wooden_shears_iron_trim"
+              }
+            },
+            {
+              "when": "minecraft:lapis",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/wooden_shears_lapis_trim"
+              }
+            },
+            {
+              "when": "minecraft:netherite",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/wooden_shears_netherite_trim"
+              }
+            },
+            {
+              "when": "minecraft:quartz",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/wooden_shears_quartz_trim"
+              }
+            },
+            {
+              "when": "minecraft:redstone",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/wooden_shears_redstone_trim"
+              }
+            },
+            {
+              "when": "minecraft:resin",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/wooden_shears_resin_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:coal_dust",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/wooden_shears_coal_dust_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:bark",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/wooden_shears_bark_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:turtle_scute",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/wooden_shears_turtle_scute_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:ice",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/wooden_shears_ice_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:chorus",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/wooden_shears_chorus_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:rose_gold",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/wooden_shears_rose_gold_trim"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/shears/wooden_shears_wood_trim"
+          }
+        }
+      },
+      {
+        "when": 131,
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:trim_material",
+          "cases": [
+            {
+              "when": "minecraft:amethyst",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/stone_shears_amethyst_trim"
+              }
+            },
+            {
+              "when": "minecraft:copper",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/stone_shears_copper_trim"
+              }
+            },
+            {
+              "when": "minecraft:diamond",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/stone_shears_diamond_trim"
+              }
+            },
+            {
+              "when": "minecraft:emerald",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/stone_shears_emerald_trim"
+              }
+            },
+            {
+              "when": "minecraft:gold",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/stone_shears_gold_trim"
+              }
+            },
+            {
+              "when": "minecraft:iron",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/stone_shears_iron_trim"
+              }
+            },
+            {
+              "when": "minecraft:lapis",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/stone_shears_lapis_trim"
+              }
+            },
+            {
+              "when": "minecraft:netherite",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/stone_shears_netherite_trim"
+              }
+            },
+            {
+              "when": "minecraft:quartz",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/stone_shears_quartz_trim"
+              }
+            },
+            {
+              "when": "minecraft:redstone",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/stone_shears_redstone_trim"
+              }
+            },
+            {
+              "when": "minecraft:resin",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/stone_shears_resin_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:coal_dust",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/stone_shears_coal_dust_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:bark",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/stone_shears_bark_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:turtle_scute",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/stone_shears_turtle_scute_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:ice",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/stone_shears_ice_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:chorus",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/stone_shears_chorus_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:rose_gold",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/stone_shears_rose_gold_trim"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/shears/stone_shears_wood_trim"
+          }
+        }
+      },
+      {
+        "when": 190,
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:trim_material",
+          "cases": [
+            {
+              "when": "minecraft:amethyst",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/copper_shears_amethyst_trim"
+              }
+            },
+            {
+              "when": "minecraft:copper",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/copper_shears_copper_trim"
+              }
+            },
+            {
+              "when": "minecraft:diamond",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/copper_shears_diamond_trim"
+              }
+            },
+            {
+              "when": "minecraft:emerald",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/copper_shears_emerald_trim"
+              }
+            },
+            {
+              "when": "minecraft:gold",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/copper_shears_gold_trim"
+              }
+            },
+            {
+              "when": "minecraft:iron",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/copper_shears_iron_trim"
+              }
+            },
+            {
+              "when": "minecraft:lapis",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/copper_shears_lapis_trim"
+              }
+            },
+            {
+              "when": "minecraft:netherite",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/copper_shears_netherite_trim"
+              }
+            },
+            {
+              "when": "minecraft:quartz",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/copper_shears_quartz_trim"
+              }
+            },
+            {
+              "when": "minecraft:redstone",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/copper_shears_redstone_trim"
+              }
+            },
+            {
+              "when": "minecraft:resin",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/copper_shears_resin_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:coal_dust",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/copper_shears_coal_dust_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:bark",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/copper_shears_bark_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:turtle_scute",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/copper_shears_turtle_scute_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:ice",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/copper_shears_ice_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:chorus",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/copper_shears_chorus_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:rose_gold",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/copper_shears_rose_gold_trim"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/shears/copper_shears_wood_trim"
+          }
+        }
+      },
+      {
+        "when": 32,
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:trim_material",
+          "cases": [
+            {
+              "when": "minecraft:amethyst",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/golden_shears_amethyst_trim"
+              }
+            },
+            {
+              "when": "minecraft:copper",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/golden_shears_copper_trim"
+              }
+            },
+            {
+              "when": "minecraft:diamond",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/golden_shears_diamond_trim"
+              }
+            },
+            {
+              "when": "minecraft:emerald",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/golden_shears_emerald_trim"
+              }
+            },
+            {
+              "when": "minecraft:gold",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/golden_shears_gold_trim"
+              }
+            },
+            {
+              "when": "minecraft:iron",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/golden_shears_iron_trim"
+              }
+            },
+            {
+              "when": "minecraft:lapis",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/golden_shears_lapis_trim"
+              }
+            },
+            {
+              "when": "minecraft:netherite",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/golden_shears_netherite_trim"
+              }
+            },
+            {
+              "when": "minecraft:quartz",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/golden_shears_quartz_trim"
+              }
+            },
+            {
+              "when": "minecraft:redstone",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/golden_shears_redstone_trim"
+              }
+            },
+            {
+              "when": "minecraft:resin",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/golden_shears_resin_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:coal_dust",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/golden_shears_coal_dust_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:bark",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/golden_shears_bark_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:turtle_scute",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/golden_shears_turtle_scute_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:ice",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/golden_shears_ice_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:chorus",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/golden_shears_chorus_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:rose_gold",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/golden_shears_rose_gold_trim"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/shears/golden_shears_wood_trim"
+          }
+        }
+      },
+      {
+        "when": 1561,
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:trim_material",
+          "cases": [
+            {
+              "when": "minecraft:amethyst",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/diamond_shears_amethyst_trim"
+              }
+            },
+            {
+              "when": "minecraft:copper",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/diamond_shears_copper_trim"
+              }
+            },
+            {
+              "when": "minecraft:diamond",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/diamond_shears_diamond_trim"
+              }
+            },
+            {
+              "when": "minecraft:emerald",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/diamond_shears_emerald_trim"
+              }
+            },
+            {
+              "when": "minecraft:gold",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/diamond_shears_gold_trim"
+              }
+            },
+            {
+              "when": "minecraft:iron",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/diamond_shears_iron_trim"
+              }
+            },
+            {
+              "when": "minecraft:lapis",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/diamond_shears_lapis_trim"
+              }
+            },
+            {
+              "when": "minecraft:netherite",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/diamond_shears_netherite_trim"
+              }
+            },
+            {
+              "when": "minecraft:quartz",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/diamond_shears_quartz_trim"
+              }
+            },
+            {
+              "when": "minecraft:redstone",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/diamond_shears_redstone_trim"
+              }
+            },
+            {
+              "when": "minecraft:resin",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/diamond_shears_resin_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:coal_dust",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/diamond_shears_coal_dust_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:bark",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/diamond_shears_bark_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:turtle_scute",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/diamond_shears_turtle_scute_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:ice",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/diamond_shears_ice_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:chorus",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/diamond_shears_chorus_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:rose_gold",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/diamond_shears_rose_gold_trim"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/shears/diamond_shears_wood_trim"
+          }
+        }
+      },
+      {
+        "when": 2031,
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:trim_material",
+          "cases": [
+            {
+              "when": "minecraft:amethyst",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/netherite_shears_amethyst_trim"
+              }
+            },
+            {
+              "when": "minecraft:copper",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/netherite_shears_copper_trim"
+              }
+            },
+            {
+              "when": "minecraft:diamond",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/netherite_shears_diamond_trim"
+              }
+            },
+            {
+              "when": "minecraft:emerald",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/netherite_shears_emerald_trim"
+              }
+            },
+            {
+              "when": "minecraft:gold",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/netherite_shears_gold_trim"
+              }
+            },
+            {
+              "when": "minecraft:iron",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/netherite_shears_iron_trim"
+              }
+            },
+            {
+              "when": "minecraft:lapis",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/netherite_shears_lapis_trim"
+              }
+            },
+            {
+              "when": "minecraft:netherite",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/netherite_shears_netherite_trim"
+              }
+            },
+            {
+              "when": "minecraft:quartz",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/netherite_shears_quartz_trim"
+              }
+            },
+            {
+              "when": "minecraft:redstone",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/netherite_shears_redstone_trim"
+              }
+            },
+            {
+              "when": "minecraft:resin",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/netherite_shears_resin_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:coal_dust",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/netherite_shears_coal_dust_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:bark",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/netherite_shears_bark_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:turtle_scute",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/netherite_shears_turtle_scute_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:ice",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/netherite_shears_ice_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:chorus",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/netherite_shears_chorus_trim"
+              }
+            },
+            {
+              "when": "enhanced_trim_colors:rose_gold",
+              "model": {
+                "type": "minecraft:model",
+                "model": "more_trims:item/trims/shears/netherite_shears_rose_gold_trim"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/shears/netherite_shears_wood_trim"
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "minecraft:trim_material",
+      "cases": [
+        {
+          "when": "minecraft:amethyst",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/shears/iron_shears_amethyst_trim"
+          }
+        },
+		{
+          "when": "minecraft:copper",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/shears/iron_shears_copper_trim"
+          }
+        },
+		{
+          "when": "minecraft:diamond",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/shears/iron_shears_diamond_trim"
+          }
+        },
+		{
+          "when": "minecraft:emerald",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/shears/iron_shears_emerald_trim"
+          }
+        },
+		{
+          "when": "minecraft:gold",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/shears/iron_shears_gold_trim"
+          }
+        },
+		{
+          "when": "minecraft:iron",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/shears/iron_shears_iron_trim"
+          }
+        },
+		{
+          "when": "minecraft:lapis",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/shears/iron_shears_lapis_trim"
+          }
+        },
+		{
+          "when": "minecraft:netherite",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/shears/iron_shears_netherite_trim"
+          }
+        },
+		{
+          "when": "minecraft:quartz",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/shears/iron_shears_quartz_trim"
+          }
+        },
+		{
+          "when": "minecraft:redstone",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/shears/iron_shears_redstone_trim"
+          }
+        },
+		{
+          "when": "minecraft:resin",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/shears/iron_shears_resin_trim"
+          }
+        },
+		{
+          "when": "enhanced_trim_colors:coal_dust",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/shears/iron_shears_coal_dust_trim"
+          }
+        },
+		{
+          "when": "enhanced_trim_colors:bark",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/shears/iron_shears_bark_trim"
+          }
+        },
+		{
+          "when": "enhanced_trim_colors:turtle_scute",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/shears/iron_shears_turtle_scute_trim"
+          }
+        },
+		{
+          "when": "enhanced_trim_colors:ice",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/shears/iron_shears_ice_trim"
+          }
+        },
+		{
+          "when": "enhanced_trim_colors:chorus",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/shears/iron_shears_chorus_trim"
+          }
+        },
+		{
+          "when": "enhanced_trim_colors:rose_gold",
+          "model": {
+            "type": "minecraft:model",
+            "model": "more_trims:item/trims/shears/iron_shears_rose_gold_trim"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "minecraft:item/shears"
+      }
+    }
+  }
+}

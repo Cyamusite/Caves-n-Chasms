@@ -1,0 +1,6 @@
+{
+  "parent": "gleaming_hollow:item/hats/lepidoptera/_butterfly",
+  "textures": {
+    "0": "gleaming_hollow:item/hats/lepidoptera/monarch_butterfly"
+  }
+}

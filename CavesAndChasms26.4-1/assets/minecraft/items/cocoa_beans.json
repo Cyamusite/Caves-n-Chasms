@@ -1,0 +1,41 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "minecraft:custom_name",
+    "cases": [
+      {
+        "when": "Midnight Helleborus Seeds",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:block/nature/midnight_helleborus"
+		}
+      },
+      {
+        "when": "Gladiolus Black Star Seeds",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:block/nature/gladiolus_black_star"
+		}
+      },
+      {
+        "when": "Black Poppy Seeds",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:block/nature/black_poppy"
+		}
+      },
+      {
+        "when": "Black Tulip Seeds",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:block/nature/black_tulip"
+		}
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/cocoa_beans"
+    }
+  }
+}

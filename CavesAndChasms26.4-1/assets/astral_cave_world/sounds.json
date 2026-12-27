@@ -1,0 +1,62 @@
+{
+	"music_disc.pressure_fields": {
+	 "sounds": [
+	  "astral_cave_world:pressure_fields"],
+    "replace": false
+	},
+	"music_disc.altered_stairwell": {
+	 "sounds": [
+	  "astral_cave_world:altered_stairwell"],
+    "replace": false
+	},
+	"music_disc.imbrued_marble": {
+	 "sounds": [
+	  "astral_cave_world:imbrued_marble"],
+    "replace": false
+	},
+	"music_disc.solar_fall": {
+	 "sounds": [
+	  "astral_cave_world:solar_fall"],
+    "replace": false
+	},
+	"music_disc.song_bird": {
+	 "sounds": [
+	  "astral_cave_world:song_bird"],
+    "replace": false
+	},
+	"music_disc.absent_effect": {
+	 "sounds": [
+	  "astral_cave_world:absent_effect"],
+    "replace": false
+	},
+	"music_disc.accursed": {
+	 "sounds": [
+	  "astral_cave_world:accursed"],
+    "replace": false
+	},
+	"music_disc.heat_death": {
+	 "sounds": [
+	  "astral_cave_world:heat_death"],
+    "replace": false
+	},
+	"music_disc.underground": {
+	 "sounds": [
+	  "astral_cave_world:underground"],
+    "replace": false
+	},
+	"music_disc.pressure_determined": {
+	 "sounds": [
+	  "astral_cave_world:pressure_determined"],
+    "replace": false
+	},
+	"music_disc.hermetic_star": {
+	 "sounds": [
+	  "astral_cave_world:hermetic_star"],
+    "replace": false
+	},
+	"music_disc.poison_system": {
+	 "sounds": [
+	  "astral_cave_world:poison_system"],
+    "replace": false
+	}
+}

@@ -1,0 +1,710 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "minecraft:custom_name",
+    "cases": [
+      {
+        "when": "Apple Pie",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/apple_pie"
+		}
+      },
+      {
+        "when": "Apple Slice",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/apple_slice"
+		}
+      },
+      {
+        "when": "Burnt Marshmallow on a Stick",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/burnt_marshmallow_on_a_stick"
+		}
+      },
+      {
+        "when": "Butter",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/butter"
+		}
+      },
+      {
+        "when": "Buttered Toast",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/buttered_toast"
+		}
+      },
+      {
+        "when": "Calamari",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/calamari"
+		}
+      },
+      {
+        "when": "Cheese",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/cheese"
+		}
+      },
+      {
+        "when": "Cheese Sandwich",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/cheese_sandwich"
+		}
+      },
+      {
+        "when": "Cherries",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/cherries"
+		}
+      },
+      {
+        "when": "Cherry Pie",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/cherry_pie"
+		}
+      },
+      {
+        "when": "Chocolate Bar",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/chocolate_bar"
+		}
+      },
+      {
+        "when": "Chocolate Covered Apple",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/chocolate_covered_apple"
+		}
+      },
+      {
+        "when": "Chocolate Covered Lychee",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/chocolate_covered_lychee"
+		}
+      },
+      {
+        "when": "Chocolate Covered Marshmallow",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/chocolate_covered_marshmallow"
+		}
+      },
+      {
+        "when": "Chocolate Covered Pretzel",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/chocolate_covered_pretzel"
+		}
+      },
+      {
+        "when": "Chocolate Covered Strawberry",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/chocolate_covered_strawberry"
+		}
+      },
+      {
+        "when": "Chocolate Cupcake",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/chocolate_cupcake"
+		}
+      },
+      {
+        "when": "Chorus Fruit Jam",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/chorus_fruit_jam"
+		}
+      },
+      {
+        "when": "Chorus Pie",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/chorus_pie"
+		}
+      },
+      {
+        "when": "Cocoa Powder",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/cocoa_powder"
+		}
+      },
+      {
+        "when": "Cooked Calamari",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/cooked_calamari"
+		}
+      },
+      {
+        "when": "Cooked Frog Legs",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/cooked_frog_legs"
+		}
+      },
+      {
+        "when": "Cooked Goat Chop",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/cooked_goat_chop"
+		}
+      },
+      {
+        "when": "Cooked Mooshroom Beef",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/cooked_mooshroom_beef"
+		}
+      },
+      {
+        "when": "Cream Bottle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/cream_bottle"
+		}
+      },
+      {
+        "when": "Cream Bowl",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/cream_bowl"
+		}
+      },
+      {
+        "when": "Cream Dollop",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/cream_dollop"
+		}
+      },
+      {
+        "when": "Dried Vanilla Beans",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/dried_vanilla_beans"
+		}
+      },
+      {
+        "when": "Enderpuffs Cereal",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/enderpuffs_cereal"
+		}
+      },
+      {
+        "when": "Ender Donut",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/ender_donut"
+		}
+      },
+      {
+        "when": "Firefly Jar",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/firefly_jar"
+		}
+      },
+      {
+        "when": "Fried Egg",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/fried_egg"
+		}
+      },
+      {
+        "when": "Frog Legs",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/frog_legs"
+		}
+      },
+      {
+        "when": "Fungus Stew",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/fungus_stew"
+		}
+      },
+      {
+        "when": "Glass Jar",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/glass_jar"
+		}
+      },
+      {
+        "when": "Glow Berry Jam",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/glow_berry_jam"
+		}
+      },
+      {
+        "when": "Glow Berry Pie",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/glow_berry_pie"
+		}
+      },
+      {
+        "when": "Goat Chop",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/goat_chop"
+		}
+      },
+      {
+        "when": "Graham Cracker",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/graham_cracker"
+		}
+      },
+      {
+        "when": "Grape Jam",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/grape_jam"
+		}
+      },
+      {
+        "when": "Honey Covered Apple",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/honey_covered_apple"
+		}
+      },
+      {
+        "when": "Kitchen Knife",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/kitchen_knife"
+		}
+      },
+      {
+        "when": "Lychee",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/lychee"
+		}
+      },
+      {
+        "when": "Lychee Boba Tea",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/lychee_boba_tea"
+		}
+      },
+      {
+        "when": "Lychee Jam",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/lychee_jam"
+		}
+      },
+      {
+        "when": "Lychee Seed",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/lychee_seed"
+		}
+      },
+      {
+        "when": "Lychee Seeds",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/lychee_seeds"
+		}
+      },
+      {
+        "when": "Make Models",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/make_models"
+		}
+      },
+      {
+        "when": "Marshmallow",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/marshmallow"
+		}
+      },
+      {
+        "when": "Marshmallow on a Stick",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/marshmallow_on_a_stick"
+		}
+      },
+      {
+        "when": "Melon Jam",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/melon_jam"
+		}
+      },
+      {
+        "when": "Milk Bottle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/milk_bottle"
+		}
+      },
+      {
+        "when": "Milk Bowl",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/milk_bowl"
+		}
+      },
+      {
+        "when": "Moon Cookie",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/moon_cookie"
+		}
+      },
+      {
+        "when": "Mooshroom Beef",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/mooshroom_beef"
+		}
+      },
+      {
+        "when": "Mortar And Pestle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/mortar_and_pestle"
+		}
+      },
+      {
+        "when": "Moss Clump",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/moss_clump"
+		}
+      },
+      {
+        "when": "Popcorn",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/popcorn"
+		}
+      },
+      {
+        "when": "Pretzel",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/pretzel"
+		}
+      },
+      {
+        "when": "Pumpkin Slice",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/pumpkin_slice"
+		}
+      },
+      {
+        "when": "Roasted Beetroot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/roasted_beetroot"
+		}
+      },
+      {
+        "when": "Roasted Carrot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/roasted_carrot"
+		}
+      },
+      {
+        "when": "Roasted Marshmallow on a Stick",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/roasted_marshmallow_on_a_stick"
+		}
+      },
+      {
+        "when": "Salt",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/salt"
+		}
+      },
+      {
+        "when": "Sliced Bread",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/sliced_bread"
+		}
+      },
+      {
+        "when": "Smore",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/smore"
+		}
+      },
+      {
+        "when": "Strawberry",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/strawberry"
+		}
+      },
+      {
+        "when": "Strawberry Cupcake",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/strawberry_cupcake"
+		}
+      },
+      {
+        "when": "Strawberry Jam",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/strawberry_jam"
+		}
+      },
+      {
+        "when": "Strawberry Seeds",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/strawberry_seeds"
+		}
+      },
+      {
+        "when": "Sugar Cookie",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/sugar_cookie"
+		}
+      },
+      {
+        "when": "Sugar Cookie Dough",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/sugar_cookie_dough"
+		}
+      },
+      {
+        "when": "Sunflower Seeds",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/sunflower_seeds"
+		}
+      },
+      {
+        "when": "Sweet Berry Jam",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/sweet_berry_jam"
+		}
+      },
+      {
+        "when": "Toast",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/toast"
+		}
+      },
+      {
+        "when": "Toast With Chorus Fruit Jam",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/toast_with_chorus_fruit_jam"
+		}
+      },
+      {
+        "when": "Toast With Glow Berry Jam",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/toast_with_glow_berry_jam"
+		}
+      },
+      {
+        "when": "Toast With Grape Jam",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/toast_with_grape_jam"
+		}
+      },
+      {
+        "when": "Toast With Lychee Jam",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/toast_with_lychee_jam"
+		}
+      },
+      {
+        "when": "Toast With Melon Jam",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/toast_with_melon_jam"
+		}
+      },
+      {
+        "when": "Toast With Strawberry Jam",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/toast_with_strawberry_jam"
+		}
+      },
+      {
+        "when": "Toast With Sweet Berry Jam",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/toast_with_sweet_berry_jam"
+		}
+      },
+      {
+        "when": "Vanilla Beans",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/vanilla_beans"
+		}
+      },
+      {
+        "when": "Vanilla Cupcake",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/vanilla_cupcake"
+		}
+      },
+      {
+        "when": "Vanilla Extract",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/vanilla_extract"
+		}
+      },
+      {
+        "when": "Vanilla Seeds",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/vanilla_seeds"
+		}
+      },
+      {
+        "when": "Wheat Flour",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/wheat_flour"
+		}
+      },
+      {
+        "when": "Wheat Flour Bowl",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/wheat_flour_bowl"
+		}
+      },
+      {
+        "when": "Whipped Cream Dollop",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:item/snacks/whipped_cream_dollop"
+		}
+      },
+	  
+	  
+	  
+	  
+	  {
+        "when": "Jar",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:block/jar"
+        }
+      },
+      {
+        "when": "Cookie Jar",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:block/cookie_jar"
+        }
+      },
+      {
+        "when": "Firefly Jar Block",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:block/firefly_jar_block"
+        }
+      },
+      {
+        "when": "Chorus Fruit Jam Block",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:block/chorus_fruit_jam_block"
+        }
+      },
+      {
+        "when": "Glow Berry Jam Block",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:block/glow_berry_jam_block"
+        }
+      },
+      {
+        "when": "Grape Jam Block",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:block/grape_jam_block"
+        }
+      },
+      {
+        "when": "Lychee Jam Block",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:block/lychee_jam_block"
+        }
+      },
+      {
+        "when": "Melon Jam Block",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:block/melon_jam_block"
+        }
+      },
+      {
+        "when": "Strawberry Jam Block",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:block/strawberry_jam_block"
+        }
+      },
+      {
+        "when": "Sweet Berry Jam Block",
+        "model": {
+          "type": "minecraft:model",
+          "model": "deco_cit:block/sweet_berry_jam_block"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/melon_slice"
+    }
+  }
+}

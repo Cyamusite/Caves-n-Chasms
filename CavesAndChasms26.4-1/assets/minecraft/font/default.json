@@ -1,0 +1,25 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "astral_cave_world:font/test.png",
+      "ascent": 9,
+      "height": 75,
+      "chars": [""]
+    },
+    {
+      "type": "bitmap",
+      "file": "astral_cave_world:font/crafting_reinforced_pickaxe.png",
+      "height": 50,
+      "ascent": 8,
+      "chars": ["𞠀"]
+    },
+    {
+      "type": "bitmap",
+      "file": "astral_cave_world:font/crafting_reinforced_pickaxe.png",
+      "height": 50,
+      "ascent": 8,
+      "chars": ["𐀅"]
+    }
+  ]
+}

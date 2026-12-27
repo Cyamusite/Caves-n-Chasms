@@ -1,0 +1,29 @@
+{
+  "layers": {
+    "horse_body": [
+      {
+        "texture": "astral_cave_world:wooden"
+      }
+    ],
+    "humanoid": [
+      {
+        "texture": "astral_cave_world:wooden"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "astral_cave_world:wooden"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "astral_cave_world:wooden"
+      }
+    ],
+    "nautilus_body": [
+      {
+        "texture": "astral_cave_world:wooden"
+      }
+    ]
+  }
+}

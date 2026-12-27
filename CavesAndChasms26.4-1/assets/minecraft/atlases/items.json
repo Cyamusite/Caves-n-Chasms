@@ -1,0 +1,62 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:directory",
+      "prefix": "item/",
+      "source": "item"
+    },
+    {
+      "type": "minecraft:paletted_permutations",
+      "palette_key": "minecraft:trim_base",
+      "permutations": {
+        "amethyst": "minecraft:trim/amethyst",
+        "copper": "minecraft:trim/copper",
+        "copper_darker": "minecraft:trim/copper_darker",
+        "diamond": "minecraft:trim/diamond",
+        "diamond_darker": "minecraft:trim/diamond_darker",
+        "emerald": "minecraft:trim/emerald",
+        "gold": "minecraft:trim/gold",
+        "gold_darker": "minecraft:trim/gold_darker",
+        "iron": "minecraft:trim/iron",
+        "iron_darker": "minecraft:trim/iron_darker",
+        "lapis": "minecraft:trim/lapis",
+        "netherite": "minecraft:trim/netherite",
+        "netherite_darker": "minecraft:trim/netherite_darker",
+        "quartz": "minecraft:trim/quartz",
+        "redstone": "minecraft:trim/redstone",
+        "resin": "minecraft:trim/resin",
+
+        "coal_dust": "minecraft:trim/coal_dust",
+        "bark": "minecraft:trim/bark",
+        "turtle_scute": "minecraft:trim/turtle_scute",
+        "ice": "minecraft:trim/ice",
+        "chorus": "minecraft:trim/chorus",
+        "rose_gold": "minecraft:trim/rose_gold"
+      },
+      "textures": [
+        "minecraft:trims/items/helmet_trim",
+        "minecraft:trims/items/chestplate_trim",
+        "minecraft:trims/items/leggings_trim",
+        "minecraft:trims/items/boots_trim",
+        "more_trims:trims/items/axe_trim",
+        "more_trims:trims/items/bow_pulling_0_trim",
+        "more_trims:trims/items/bow_pulling_1_trim",
+        "more_trims:trims/items/bow_pulling_2_trim",
+        "more_trims:trims/items/bow_trim",
+        "more_trims:trims/items/crossbow_trim",
+        "more_trims:trims/items/fishing_rod_trim",
+        "more_trims:trims/items/hoe_trim",
+        "more_trims:trims/items/mace_trim",
+        "more_trims:trims/items/pickaxe_trim",
+        "more_trims:trims/items/shears_trim",
+        "more_trims:trims/items/shovel_trim",
+        "more_trims:trims/items/spear_in_hand_trim",
+        "more_trims:trims/items/spear_trim",
+        "more_trims:trims/items/sword_trim",
+        "more_trims:trims/items/trident_held_trim",
+        "more_trims:trims/items/trident_trim",
+        "more_trims:trims/items/totem_of_undying_trim"
+      ]
+    }
+  ]
+}

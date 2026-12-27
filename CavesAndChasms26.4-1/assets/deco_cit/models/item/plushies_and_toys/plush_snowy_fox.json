@@ -1,0 +1,6 @@
+{
+  "parent": "deco_cit:item/plushies_and_toys/plush_fox",
+  "textures": {
+    "0": "deco_cit:item/plushies_and_toys/snow_fox_sleep"
+  }
+}

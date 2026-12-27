@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "more_trims:item/sliced/stone_shears_sliced",
+    "layer1": "more_trims:trims/items/shears_trim_copper"
+  }
+}

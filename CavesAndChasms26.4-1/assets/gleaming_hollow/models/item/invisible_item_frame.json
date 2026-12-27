@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "gleaming_hollow:item/invisible_item_frame"
+  }
+}

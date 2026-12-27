@@ -1,0 +1,29 @@
+{
+  "layers": {
+    "horse_body": [
+      {
+        "texture": "astral_cave_world:voidstar"
+      }
+    ],
+    "humanoid": [
+      {
+        "texture": "astral_cave_world:voidstar"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "astral_cave_world:voidstar"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "astral_cave_world:voidstar"
+      }
+    ],
+    "nautilus_body": [
+      {
+        "texture": "astral_cave_world:voidstar"
+      }
+    ]
+  }
+}
