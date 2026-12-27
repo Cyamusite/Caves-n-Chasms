@@ -1,0 +1,42 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 10387312,
+    "separation": 4,
+    "spacing": 16
+  },
+  "structures": [
+    {
+      "structure": "astral_cave_world:village_mangrove_swamp",
+      "weight": 1
+    },
+    {
+      "structure": "astral_cave_world:village_mushroom_fields",
+      "weight": 1
+    },
+    {
+      "structure": "astral_cave_world:village_birch_forest",
+      "weight": 1
+    },
+    {
+      "structure": "astral_cave_world:village_dark_forest",
+      "weight": 1
+    },
+    {
+      "structure": "astral_cave_world:village_pale_garden",
+      "weight": 1
+    },
+    {
+      "structure": "astral_cave_world:village_jungle",
+      "weight": 1
+    },
+    {
+      "structure": "astral_cave_world:village_cherry_grove",
+      "weight": 1
+    },
+    {
+      "structure": "astral_cave_world:village_dappled_forest",
+      "weight": 1
+    }
+  ]
+}

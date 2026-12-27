@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "minecraft:amethyst_shard",
+  "base": "minecraft:elytra",
+  "result": {
+    "id": "minecraft:elytra",
+    "components": {
+      "minecraft:equippable": {
+        "slot": "chest",
+        "equip_sound": "minecraft:item.armor.equip_elytra",
+        "asset_id": "more_trims:amethyst_elytra",
+        "damage_on_hurt": false
+      },
+      "minecraft:item_name": "Amethyst Elytra",
+      "minecraft:item_model": "more_trims:amethyst_elytra"
+    }
+  }
+}

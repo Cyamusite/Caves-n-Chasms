@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:entity_properties",
+  "entity": "this",
+  "predicate": {
+    "minecraft:equipment": {
+      "chest": {
+        "components": {
+          "minecraft:enchantments": {
+            "astral_cave_world:shiftlocation": 1
+          }
+        }
+      }
+    },
+    "minecraft:stepping_on": {
+      "block": {
+        "blocks": "#astral_cave_world:shiftlocation_blocks"
+      }
+    },
+    "minecraft:flags": {
+      "is_sneaking": true,
+      "is_on_ground": true,
+      "is_flying": false
+    }
+  }
+}

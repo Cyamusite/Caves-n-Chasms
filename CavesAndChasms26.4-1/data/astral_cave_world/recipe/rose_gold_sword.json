@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "r",
+    "r",
+    "s"
+  ],
+  "key": {
+    "r": [
+      "minecraft:test_instance_block"
+    ],
+    "s": [
+      "stick"
+    ]
+  },
+  "result": {
+    "id": "minecraft:golden_sword",
+    "components": {
+      "minecraft:max_damage": 512,
+      "minecraft:item_name": {
+        "translate": "item.minecraft.rose_gold_sword",
+        "fallback": "Rose Gold Sword"
+      },
+      "minecraft:item_model": "astral_cave_world:rose_gold_sword",
+      "minecraft:repairable": {
+        "items": "#astral_cave_world:rose_gold_tool_materials"
+      },
+      "minecraft:enchantable": {
+        "value": 19
+      }
+    },
+    "count": 1
+  }
+}

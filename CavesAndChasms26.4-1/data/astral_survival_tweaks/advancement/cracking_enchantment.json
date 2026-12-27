@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:cracked_stone_bricks",
+      "components": {
+        "minecraft:enchantment_glint_override": true
+      }
+    },
+    "title": "Cracking Enchantment",
+    "description": [
+      "",
+      {
+        "text": "A custom Enchantment that cracks blocks down.",
+        "color": "dark_purple"
+      }
+    ],
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "parent": "astral_survival_tweaks:astral_survival_tweaks",
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

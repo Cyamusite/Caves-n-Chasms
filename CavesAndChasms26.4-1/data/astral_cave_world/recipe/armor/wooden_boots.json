@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "X": "minecraft:jigsaw"
+  },
+  "pattern": [
+    "X X",
+    "X X"
+  ],
+  "result": {
+    "id": "minecraft:iron_boots",
+    "components": {
+      "minecraft:equippable": {
+        "slot": "feet",
+        "equip_sound": "minecraft:item.armor.equip_generic",
+        "asset_id": "astral_cave_world:wooden"
+      },
+      "minecraft:max_damage": 65,
+      "minecraft:item_name": {
+        "translate": "item.minecraft.wooden_boots",
+        "fallback": "Wooden Boots"
+      },
+      "minecraft:item_model": "astral_cave_world:wooden_boots",
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "id": "minecraft:armor.boots",
+          "amount": 1,
+          "operation": "add_value",
+          "slot": "feet"
+        }
+      ]
+    }
+  }
+}

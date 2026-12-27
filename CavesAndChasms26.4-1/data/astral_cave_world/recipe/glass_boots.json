@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "X": "minecraft:glass"
+  },
+  "pattern": [
+    "X X",
+    "X X"
+  ],
+  "result": {
+    "id": "minecraft:iron_boots",
+    "components": {
+      "minecraft:equippable": {
+        "slot": "feet",
+        "equip_sound": "minecraft:item.armor.equip_diamond",
+        "asset_id": "astral_cave_world:glass"
+      },
+      "minecraft:max_damage": 4,
+      "minecraft:item_name": {
+        "translate": "item.minecraft.glass_boots",
+        "fallback": "Glass Boots"
+      },
+      "minecraft:item_model": "astral_cave_world:glass_boots",
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor_toughness",
+          "id": "minecraft:armor.boots",
+          "amount": 6,
+          "operation": "add_value",
+          "slot": "feet"
+        },
+        {
+          "type": "minecraft:armor",
+          "id": "minecraft:armor.boots",
+          "amount": 6,
+          "operation": "add_value",
+          "slot": "feet"
+        }
+      ]
+    }
+  }
+}

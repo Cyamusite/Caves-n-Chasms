@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.35,
+  "ingredient": "minecraft:beetroot",
+  "result": {
+    "id": "minecraft:poisonous_potato",
+    "components": {
+      "minecraft:consumable": {
+        "on_consume_effects": [
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [],
+            "probability": 0
+          }
+        ]
+      },
+      "minecraft:item_name": "Cooked Beetroot",
+      "minecraft:food": {
+        "nutrition": 3,
+        "saturation": 2.3
+      }
+    }
+  }
+}

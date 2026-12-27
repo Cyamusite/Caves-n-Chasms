@@ -1,0 +1,20 @@
+{
+  "values": [
+    "minecraft:amethyst_shard",
+    "minecraft:copper_ingot",
+    "minecraft:diamond",
+    "minecraft:emerald",
+    "minecraft:gold_ingot",
+    "minecraft:iron_ingot",
+    "minecraft:lapis_lazuli",
+    "minecraft:netherite_ingot",
+    "minecraft:quartz",
+    "minecraft:redstone",
+    "minecraft:resin_brick",
+    "minecraft:poisonous_potato",
+    "minecraft:test_instance_block",
+    "minecraft:turtle_scute",
+    "minecraft:popped_chorus_fruit",
+    "minecraft:jigsaw"
+  ]
+}

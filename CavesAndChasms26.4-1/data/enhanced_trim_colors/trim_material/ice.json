@@ -1,0 +1,8 @@
+{
+  "description": {
+    "color": "#11bbfb",
+    "translate": "trim_material.minecraft.ice",
+    "fallback": "Ice"
+  },
+  "palette_id": "minecraft:trim/ice"
+}

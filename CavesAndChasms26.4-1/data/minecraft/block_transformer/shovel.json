@@ -1,0 +1,111 @@
+[
+  {
+    "block_state_provider": {
+      "type": "minecraft:rule_based",
+      "rules": [
+        {
+          "if_true": {
+            "type": "minecraft:matching_blocks",
+            "blocks": [
+              "minecraft:stone_bricks"
+            ]
+          },
+          "then": {
+            "id": "minecraft:cracked_stone_bricks"
+          }
+        },
+        {
+          "if_true": {
+            "type": "minecraft:matching_blocks",
+            "blocks": [
+              "minecraft:infested_stone_bricks"
+            ]
+          },
+          "then": {
+            "id": "minecraft:infested_cracked_stone_bricks"
+          }
+        },
+        {
+          "if_true": {
+            "type": "minecraft:matching_blocks",
+            "blocks": [
+              "minecraft:deepslate_bricks"
+            ]
+          },
+          "then": {
+            "id": "minecraft:cracked_deepslate_bricks"
+          }
+        },
+        {
+          "if_true": {
+            "type": "minecraft:matching_blocks",
+            "blocks": [
+              "minecraft:deepslate_tiles"
+            ]
+          },
+          "then": {
+            "id": "minecraft:cracked_deepslate_tiles"
+          }
+        },
+        {
+          "if_true": {
+            "type": "minecraft:matching_blocks",
+            "blocks": [
+              "minecraft:nether_bricks"
+            ]
+          },
+          "then": {
+            "id": "minecraft:cracked_nether_bricks"
+          }
+        },
+        {
+          "if_true": {
+            "type": "minecraft:matching_blocks",
+            "blocks": [
+              "minecraft:polished_blackstone_bricks"
+            ]
+          },
+          "then": {
+            "id": "minecraft:cracked_polished_blackstone_bricks"
+          }
+        }
+      ]
+    },
+    "sound": "minecraft:block.stone.break"
+  },
+  {
+    "block_state_provider": {
+      "type": "minecraft:rule_based",
+      "rules": [
+        {
+          "if_true": {
+            "type": "minecraft:all_of",
+            "predicates": [
+              {
+                "type": "minecraft:matching_block_tag",
+                "tag": "minecraft:turns_into_dirt_path"
+              },
+              {
+                "type": "minecraft:matching_block_tag",
+                "offset": [
+                  0,
+                  1,
+                  0
+                ],
+                "tag": "minecraft:air"
+              }
+            ]
+          },
+          "then": {
+            "id": "minecraft:dirt_path"
+          }
+        }
+      ]
+    },
+    "disallowed_faces": [
+      "down"
+    ],
+    "item_damage_per_use": 1,
+    "sound": "minecraft:item.shovel.flatten"
+  }
+]

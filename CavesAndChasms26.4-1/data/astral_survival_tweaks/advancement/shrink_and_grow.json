@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:splash_potion",
+      "components": {
+        "minecraft:potion_contents": {
+          "custom_color": 252003
+        }
+      }
+    },
+    "title": "Growing and Shrinking",
+    "description": [
+      "",
+      {
+        "text": "Two new potions where you can grow and shrink.\n(Brewed with Awkward Potions and Mushrooms.)",
+        "color": "green"
+      }
+    ],
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "parent": "astral_survival_tweaks:astral_survival_tweaks",
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "rewards": {
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "astral_survival_tweaks:load",
+	  "astral_cave_world:load"
+  ]
+}

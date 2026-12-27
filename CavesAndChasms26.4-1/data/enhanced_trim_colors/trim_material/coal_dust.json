@@ -1,0 +1,8 @@
+{
+  "description": {
+    "color": "#313034",
+    "translate": "trim_material.minecraft.coal_dust",
+    "fallback": "Coal Dust"
+  },
+  "palette_id": "minecraft:trim/coal_dust"
+}

@@ -1,0 +1,8 @@
+{
+  "description": {
+    "color": "#df9395",
+    "translate": "trim_material.minecraft.rose_gold",
+    "fallback": "Rose Gold"
+  },
+  "palette_id": "minecraft:trim/rose_gold"
+}

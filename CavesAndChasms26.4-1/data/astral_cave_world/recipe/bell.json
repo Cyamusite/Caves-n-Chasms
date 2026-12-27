@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SPS",
+    " G "
+  ],
+  "key": {
+    "S": [
+      "minecraft:stick"
+    ],
+    "P": [
+      "minecraft:gold_ingot"
+    ],
+    "G": [
+      "minecraft:gold_block"
+    ]
+  },
+  "result": {
+    "id": "minecraft:bell"
+  }
+}

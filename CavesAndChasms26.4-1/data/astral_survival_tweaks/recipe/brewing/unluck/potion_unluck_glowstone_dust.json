@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:brewing",
+  "input": {
+    "item": "minecraft:potion",
+    "potion_contents": {
+      "effects": {
+        "contains": [
+          {
+            "minecraft:unluck": {
+              "amplifier": 0
+            }
+          }
+        ]
+      }
+    }
+  },
+  "output": {
+    "components": {
+      "minecraft:potion_contents": {
+        "custom_name": "unluck",
+        "custom_effects": [
+          {
+            "id": "minecraft:unluck",
+            "amplifier": 1,
+            "duration": 6000
+          }
+        ]
+      }
+    },
+    "id": "minecraft:potion"
+  },
+  "reagent": {
+    "item": "minecraft:glowstone_dust"
+  }
+}

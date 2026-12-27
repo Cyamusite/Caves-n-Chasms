@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:shears",
+      "components": {
+        "minecraft:max_damage": 1561
+      }
+    },
+    "title": "Tierd Shears",
+    "frame": "goal",
+    "description": [
+      "",
+      {
+        "text": "Tierd Shears Datapack is installed.",
+        "color": "dark_aqua"
+      }
+    ],
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "parent": "astral_packs:main",
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "rr",
+    "rs",
+    " s"
+  ],
+  "key": {
+    "r": [
+      "minecraft:test_instance_block"
+    ],
+    "s": [
+      "stick"
+    ]
+  },
+  "result": {
+    "id": "minecraft:golden_axe",
+    "components": {
+      "minecraft:tool": {
+        "rules": [
+          {
+            "blocks": "#minecraft:incorrect_for_gold_tool",
+            "correct_for_drops": false
+          },
+          {
+            "blocks": "#minecraft:mineable/axe",
+            "speed": 40,
+            "correct_for_drops": true
+          }
+        ]
+      },
+      "minecraft:max_damage": 512,
+      "minecraft:item_name": {
+        "translate": "item.minecraft.rose_gold_axe",
+        "fallback": "Rose Gold Axe"
+      },
+      "minecraft:item_model": "astral_cave_world:rose_gold_axe",
+      "minecraft:repairable": {
+        "items": "#astral_cave_world:rose_gold_tool_materials"
+      },
+      "minecraft:enchantable": {
+        "value": 19
+      }
+    },
+    "count": 1
+  }
+}

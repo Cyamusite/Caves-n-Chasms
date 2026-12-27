@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    [
+      "minecraft:stick"
+    ],
+    [
+      "minecraft:armor_stand"
+    ],
+    [
+      "minecraft:stick"
+    ]
+  ],
+  "result": {
+    "components": {
+      "minecraft:entity_data": {
+        "id": "minecraft:armor_stand",
+        "ShowArms": true,
+        "Small": true
+      },
+      "minecraft:item_name": "Baby Armor Stand with Arms"
+    },
+    "count": 1,
+    "id": "minecraft:armor_stand"
+  }
+}

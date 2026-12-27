@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "mushroom_stew",
+  "ingredients": [
+    [
+      "minecraft:crimson_fungus",
+      "minecraft:warped_fungus"
+    ],
+    [
+      "minecraft:crimson_fungus",
+      "minecraft:warped_fungus"
+    ],
+    "minecraft:bowl"
+  ],
+  "result": {
+    "id": "minecraft:mushroom_stew",
+    "components": {
+      "minecraft:item_model": "astral_cave_world:fungus_stew",
+      "minecraft:item_name": {
+        "translate": "item.minecraft.fungus_stew",
+        "fallback": "Fungus Stew"
+      }
+    }
+  }
+}

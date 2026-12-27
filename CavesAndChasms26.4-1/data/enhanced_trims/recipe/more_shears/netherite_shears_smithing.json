@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "#minecraft:netherite_tool_materials",
+  "base": "minecraft:shears",
+  "result": {
+    "id": "minecraft:shears",
+    "components": {
+      "minecraft:max_damage": 2031,
+      "minecraft:item_name": "Netherite Shears"
+    }
+  },
+  "template": "minecraft:netherite_upgrade_smithing_template"
+}

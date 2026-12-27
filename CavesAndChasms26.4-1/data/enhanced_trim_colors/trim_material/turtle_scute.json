@@ -1,0 +1,8 @@
+{
+  "description": {
+    "color": "#046c2e",
+    "translate": "trim_material.minecraft.turtle_scute",
+    "fallback": "Turtle Scute"
+  },
+  "palette_id": "minecraft:trim/turtle_scute"
+}

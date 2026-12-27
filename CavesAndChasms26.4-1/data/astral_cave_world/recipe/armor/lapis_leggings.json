@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "X": "minecraft:lapis_lazuli"
+  },
+  "pattern": [
+    "XXX",
+    "X X",
+    "X X"
+  ],
+  "result": {
+    "id": "minecraft:iron_leggings",
+    "components": {
+      "minecraft:equippable": {
+        "slot": "legs",
+        "equip_sound": "minecraft:item.armor.equip_diamond",
+        "asset_id": "astral_cave_world:lapis"
+      },
+      "minecraft:max_damage": 112,
+      "minecraft:item_name": {
+        "translate": "item.minecraft.lapis_leggings",
+        "fallback": "Lapis Leggings"
+      },
+      "minecraft:item_model": "astral_cave_world:lapis_leggings",
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "id": "minecraft:armor.leggings",
+          "amount": 3,
+          "operation": "add_value",
+          "slot": "legs"
+        }
+      ]
+    }
+  }
+}

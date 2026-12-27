@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "XXX",
+    "XXX",
+    " B "
+  ],
+  "key": {
+    "X": [
+      "minecraft:snow"
+    ],
+    "B": [
+      "minecraft:bucket"
+    ]
+  },
+  "result": {
+    "id": "minecraft:powder_snow_bucket",
+    "count": 1
+  }
+}

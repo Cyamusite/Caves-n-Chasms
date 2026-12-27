@@ -1,0 +1,11 @@
+{
+  "comparator_output": 3,
+  "description": {
+    "text": "AstraKhaos - #2 SØLXR FXLL"
+  },
+  "length_in_seconds": 170,
+  "sound_event": {
+    "sound_id": "astral_cave_world:music_disc.solar_fall",
+    "range": 64
+  }
+}

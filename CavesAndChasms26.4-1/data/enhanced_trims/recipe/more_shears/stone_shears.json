@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": "#minecraft:stone_tool_materials"
+  },
+  "pattern": [
+    " #",
+    "# "
+  ],
+  "result": {
+    "components": {
+      "minecraft:max_damage": 131,
+      "minecraft:item_name": "Stone Shears"
+    },
+    "count": 1,
+    "id": "minecraft:shears"
+  }
+}

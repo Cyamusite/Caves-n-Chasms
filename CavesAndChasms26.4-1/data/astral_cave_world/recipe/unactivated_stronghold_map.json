@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "EEE",
+    "EME",
+    "EEE"
+  ],
+  "key": {
+    "M": [
+      "minecraft:map"
+    ],
+    "E": [
+      "minecraft:ender_eye"
+    ]
+  },
+  "result": {
+    "id": "minecraft:paper",
+    "components": {
+      "minecraft:item_model": "minecraft:map",
+      "minecraft:item_name": "Unactivated Stronghold Map"
+    }
+  }
+}

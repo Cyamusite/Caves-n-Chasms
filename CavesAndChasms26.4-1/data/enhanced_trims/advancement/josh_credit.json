@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:elytra",
+      "components": {
+        "minecraft:item_model": "more_trims:makeshift_elytra"
+      }
+    },
+    "title": "Makeshift Elytra",
+    "description": [
+      "",
+      {
+        "text": "Designed and Textured by Joshmanikus, Originally made for Chosen SMP.",
+        "color": "light_purple"
+      }
+    ],
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "parent": "enhanced_trims:enhanced_trims",
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

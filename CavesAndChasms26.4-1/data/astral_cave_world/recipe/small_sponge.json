@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:sponge"
+  ],
+  "result": {
+    "id": "minecraft:test_block",
+    "components": {
+      "minecraft:item_model": "astral_cave_world:small_sponge",
+      "minecraft:item_name": {
+        "translate": "item.minecraft.small_sponge",
+        "fallback": "§fSmall Sponge"
+      },
+      "minecraft:food": {
+        "nutrition": 0,
+        "saturation": 0,
+        "can_always_eat": true
+      },
+      "minecraft:consumable": {
+        "sound": "minecraft:item.brush.brushing.generic",
+        "on_consume_effects": []
+      },
+      "!minecraft:block_state": {}
+    },
+    "count": 4
+  }
+}

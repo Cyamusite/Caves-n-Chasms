@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.35,
+  "ingredient": "minecraft:carrot",
+  "result": {
+    "id": "minecraft:poisonous_potato",
+    "components": {
+      "minecraft:consumable": {
+        "on_consume_effects": [
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [],
+            "probability": 0
+          }
+        ]
+      },
+      "minecraft:item_name": "Cooked Carrot",
+      "minecraft:food": {
+        "nutrition": 5,
+        "saturation": 4.5
+      }
+    }
+  }
+}

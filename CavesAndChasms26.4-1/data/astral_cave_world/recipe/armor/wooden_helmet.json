@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "X": "minecraft:jigsaw"
+  },
+  "pattern": [
+    "XXX",
+    "X X"
+  ],
+  "result": {
+    "id": "minecraft:iron_helmet",
+    "components": {
+      "minecraft:equippable": {
+        "slot": "head",
+        "equip_sound": "minecraft:item.armor.equip_generic",
+        "asset_id": "astral_cave_world:wooden"
+      },
+      "minecraft:max_damage": 55,
+      "minecraft:item_name": {
+        "translate": "item.minecraft.wooden_helmet",
+        "fallback": "Wooden Helmet"
+      },
+      "minecraft:item_model": "astral_cave_world:wooden_helmet",
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "id": "minecraft:armor.helmet",
+          "amount": 1,
+          "operation": "add_value",
+          "slot": "head"
+        }
+      ]
+    }
+  }
+}

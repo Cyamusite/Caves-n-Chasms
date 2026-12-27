@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    [
+      "minecraft:gold_ingot"
+    ],
+    [
+      "minecraft:copper_ingot"
+    ],
+    "minecraft:iron_nugget"
+  ],
+  "result": {
+    "components": {
+      "minecraft:item_name": {
+        "translate": "item.minecraft.rose_gold_ingot",
+        "fallback": "Rose Gold Ingot",
+        "color": "white"
+      },
+      "minecraft:item_model": "astral_cave_world:rose_gold_ingot",
+      "minecraft:provides_trim_material": "enhanced_trim_colors:rose_gold"
+    },
+    "count": 2,
+    "id": "minecraft:test_instance_block"
+  }
+}

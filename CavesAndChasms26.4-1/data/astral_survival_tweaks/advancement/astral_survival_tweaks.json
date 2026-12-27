@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:diamond",
+      "components": {
+        "minecraft:trim": {
+          "material": "minecraft:diamond",
+          "pattern": "minecraft:coast"
+        }
+      }
+    },
+    "title": "Survival Tweaks",
+    "frame": "goal",
+    "description": [
+      "",
+      {
+        "text": "Astral Survival Tweaks is installed.",
+        "color": "#8150e7"
+      }
+    ],
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "parent": "astral_packs:main",
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

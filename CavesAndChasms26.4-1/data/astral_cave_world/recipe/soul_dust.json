@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "#minecraft:soul_fire_base_blocks"
+  ],
+  "result": {
+    "components": {
+      "!minecraft:consumable": {},
+      "!minecraft:food": {},
+      "minecraft:item_model": "astral_cave_world:soul_dust",
+      "minecraft:item_name": {
+        "translate": "item.minecraft.soul_dust",
+        "fallback": "Soul Dust"
+      },
+      "minecraft:block_transformer": "minecraft:soul"
+    },
+    "count": 4,
+    "id": "minecraft:poisonous_potato"
+  }
+}

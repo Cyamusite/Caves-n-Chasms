@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "sherd_does",
+  "category": "misc",
+  "ingredients": [
+    [
+      "minecraft:snort_pottery_sherd"
+    ],
+    [
+      "minecraft:brick"
+    ],
+    [
+      "minecraft:brick"
+    ]
+  ],
+  "result": {
+    "id": "minecraft:snort_pottery_sherd",
+    "count": 2
+  }
+}

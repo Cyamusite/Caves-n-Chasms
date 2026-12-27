@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "minecraft:shield",
+  "base": "minecraft:diamond_sword",
+  "result": {
+    "id": "minecraft:diamond_sword",
+    "components": {
+      "minecraft:blocks_attacks": {
+        "damage_reductions": [
+          {
+            "base": 0.4,
+            "factor": 0.4
+          }
+        ],
+        "item_damage": {
+          "threshold": 4,
+          "base": 2,
+          "factor": 1
+        },
+        "block_sound": "minecraft:entity.player.hurt",
+        "disabled_sound": "minecraft:item.shield.block"
+      }
+    }
+  }
+}

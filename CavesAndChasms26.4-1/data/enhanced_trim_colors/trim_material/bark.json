@@ -1,0 +1,8 @@
+{
+  "description": {
+    "color": "#4e3403",
+    "translate": "trim_material.minecraft.bark",
+    "fallback": "Bark"
+  },
+  "palette_id": "minecraft:trim/bark"
+}

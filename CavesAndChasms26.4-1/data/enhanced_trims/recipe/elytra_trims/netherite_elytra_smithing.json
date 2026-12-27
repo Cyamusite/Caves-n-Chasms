@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "minecraft:netherite_ingot",
+  "base": "minecraft:elytra",
+  "result": {
+    "id": "minecraft:elytra",
+    "components": {
+      "minecraft:equippable": {
+        "slot": "chest",
+        "equip_sound": "minecraft:item.armor.equip_elytra",
+        "asset_id": "more_trims:netherite_elytra",
+        "damage_on_hurt": false
+      },
+      "minecraft:item_name": "Netherite Elytra",
+      "minecraft:item_model": "more_trims:netherite_elytra",
+      "minecraft:attribute_modifiers": [
+        {
+          "amount": 3,
+          "id": "minecraft:armor.elytra",
+          "slot": "chest",
+          "type": "minecraft:armor",
+          "operation": "add_value"
+        },
+        {
+          "amount": 3,
+          "id": "minecraft:armor.elytra",
+          "slot": "chest",
+          "type": "minecraft:armor_toughness",
+          "operation": "add_value"
+        },
+        {
+          "amount": 0.10000000149011612,
+          "id": "minecraft:armor.elytra",
+          "slot": "chest",
+          "type": "minecraft:knockback_resistance",
+          "operation": "add_value"
+        }
+      ]
+    }
+  }
+}

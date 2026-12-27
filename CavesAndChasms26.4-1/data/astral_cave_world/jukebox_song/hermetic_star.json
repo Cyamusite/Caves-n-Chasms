@@ -1,0 +1,11 @@
+{
+  "comparator_output": 3,
+  "description": {
+    "text": "AstraKhaos - #9 H3RM3T1C STXR"
+  },
+  "length_in_seconds": 209,
+  "sound_event": {
+    "sound_id": "astral_cave_world:music_disc.hermetic_star",
+    "range": 64
+  }
+}

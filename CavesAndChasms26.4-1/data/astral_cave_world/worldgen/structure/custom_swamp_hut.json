@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:jigsaw",
+  "biomes": "#minecraft:has_structure/swamp_hut",
+  "terrain_adaptation": "bury",
+  "max_distance_from_center": 1,
+  "size": 1,
+  "spawn_overrides": {
+    "creature": {
+      "bounding_box": "piece",
+      "spawns": [
+        {
+          "type": "minecraft:cat",
+          "count": 1,
+          "weight": 1
+        }
+      ]
+    },
+    "monster": {
+      "bounding_box": "piece",
+      "spawns": [
+        {
+          "type": "minecraft:witch",
+          "count": 1,
+          "weight": 1
+        }
+      ]
+    }
+  },
+  "start_height": {
+    "type": "minecraft:uniform",
+    "min_inclusive": {
+      "absolute": 60
+    },
+    "max_inclusive": {
+      "absolute": 75
+    }
+  },
+  "start_pool": "astral_cave_world:custom_swamp_hut",
+  "step": "surface_structures",
+  "use_expansion_hack": false,
+  "dimension_padding": 0
+}

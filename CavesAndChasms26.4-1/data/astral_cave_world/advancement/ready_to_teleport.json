@@ -1,0 +1,35 @@
+{
+  "parent": "astral_cave_world:astral_cave_world",
+  "display": {
+    "icon": {
+      "id": "minecraft:ender_pearl"
+    },
+    "title": "Enderman Style",
+    "description": "Enchant a Chestplate with Shiftlocation",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "wear_chestplate": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#minecraft:chest_armor",
+            "components": {},
+            "predicates": {
+              "minecraft:enchantments": [
+                {
+                  "enchantments": "astral_cave_world:shiftlocation"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "astral_cave_world:give_timer_score"
+  }
+}

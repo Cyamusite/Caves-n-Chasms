@@ -1,0 +1,19 @@
+{
+  "values": [
+    "minecraft:farmer/1/wheat_emerald",
+    "minecraft:farmer/1/potato_emerald",
+    "minecraft:farmer/1/carrot_emerald",
+    "minecraft:farmer/1/beetroot_emerald",
+    "minecraft:farmer/1/emerald_bread",
+    "astral_cave_world:farmer/1/emerald_oak_sapling",
+    "astral_cave_world:farmer/1/emerald_spruce_sapling",
+    "astral_cave_world:farmer/1/emerald_birch_sapling",
+    "astral_cave_world:farmer/1/emerald_jungle_sapling",
+    "astral_cave_world:farmer/1/emerald_acacia_sapling",
+    "astral_cave_world:farmer/1/emerald_dark_oak_sapling",
+    "astral_cave_world:farmer/1/emerald_mangrove_propagule",
+    "astral_cave_world:farmer/1/emerald_cherry_sapling",
+    "astral_cave_world:farmer/1/emerald_pale_oak_sapling",
+    "astral_cave_world:farmer/1/emerald_poplar_sapling"
+  ]
+}

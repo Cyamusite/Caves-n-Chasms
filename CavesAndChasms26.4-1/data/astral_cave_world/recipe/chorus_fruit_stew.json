@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "mushroom_stew",
+  "ingredients": [
+    "minecraft:chorus_fruit",
+    "minecraft:chorus_fruit",
+    "minecraft:bowl"
+  ],
+  "result": {
+    "id": "minecraft:mushroom_stew",
+    "components": {
+      "minecraft:item_model": "astral_cave_world:chorus_fruit_stew",
+      "minecraft:item_name": {
+        "translate": "item.minecraft.chorus_fruit_stew",
+        "fallback": "Chorus Fruit Stew"
+      },
+      "minecraft:consumable": {
+        "on_consume_effects": [
+          {
+            "type": "minecraft:teleport_randomly"
+          }
+        ]
+      }
+    }
+  }
+}

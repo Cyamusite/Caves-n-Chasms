@@ -1,0 +1,18 @@
+{
+  "parent": "astral_cave_world:astral_cave_world",
+  "display": {
+    "icon": {
+      "id": "minecraft:cobbled_deepslate"
+    },
+    "title": "Welcome to the world of Caves!",
+    "description": "I hope you like rocks"
+  },
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "rewards": {
+    "function": "astral_cave_world:tp_on_load"
+  }
+}

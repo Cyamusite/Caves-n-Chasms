@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "minecraft:glass",
+  "base": "minecraft:elytra",
+  "result": {
+    "id": "minecraft:elytra",
+    "components": {
+      "minecraft:equippable": {
+        "slot": "chest",
+        "equip_sound": "minecraft:item.armor.equip_elytra",
+        "asset_id": "more_trims:glass_elytra",
+        "damage_on_hurt": false
+      },
+      "minecraft:item_name": "Glass Elytra",
+      "minecraft:item_model": "more_trims:glass_elytra"
+    }
+  }
+}

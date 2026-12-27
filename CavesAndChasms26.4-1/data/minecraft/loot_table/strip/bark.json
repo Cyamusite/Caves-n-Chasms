@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:jigsaw",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:block_transformer": "minecraft:bark",
+              "minecraft:item_model": "astral_cave_world:bark",
+              "minecraft:item_name": {
+                "translate": "item.minecraft.bark",
+                "fallback": "§fBark"
+              },
+              "minecraft:consumable": {
+                "on_consume_effects": [
+                  {
+                    "type": "minecraft:apply_effects",
+                    "effects": [
+                      {
+                        "id": "minecraft:mining_fatigue",
+                        "duration": 80
+                      }
+                    ],
+                    "probability": 0.5
+                  }
+                ]
+              },
+              "minecraft:provides_trim_material": "enhanced_trim_colors:bark",
+              "minecraft:cooking_fuel": {
+                "burn_time": "astral_cave_world:cooking/time_bark",
+                "speed_multiplier": "minecraft:cooking/speed_default"
+              }
+            }
+          }
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "minecraft:trim/bark"
+}

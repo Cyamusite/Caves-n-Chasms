@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:gift",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:turtle_scute",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:provides_trim_material": "enhanced_trim_colors:turtle_scute"
+            }
+          }
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "minecraft:gameplay/turtle_grow"
+}

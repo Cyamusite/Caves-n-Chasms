@@ -1,0 +1,1 @@
+execute store success entity @s Pos[1] double -2112 run summon husk ~ ~ ~

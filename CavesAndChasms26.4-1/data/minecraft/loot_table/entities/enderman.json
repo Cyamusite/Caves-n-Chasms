@@ -1,0 +1,200 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 1,
+                "min": 0
+              }
+            },
+            {
+              "type": "minecraft:enchanted_count_increase",
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 1,
+                "min": 0
+              },
+              "enchantment": "minecraft:looting"
+            }
+          ],
+          "name": "minecraft:ender_pearl"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:group",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:music_disc_11",
+              "modifier": {
+                "type": "minecraft:set_components",
+                "components": {
+                  "minecraft:jukebox_playable": "astral_cave_world:imbrued_marble"
+                }
+              }
+            }
+          ]
+        },
+		{
+          "type": "minecraft:group",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:music_disc_11",
+              "modifier": {
+                "type": "minecraft:set_components",
+                "components": {
+                  "minecraft:jukebox_playable": "astral_cave_world:solar_fall"
+                }
+              }
+            }
+          ]
+        },
+		{
+          "type": "minecraft:group",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:music_disc_11",
+              "modifier": {
+                "type": "minecraft:set_components",
+                "components": {
+                  "minecraft:jukebox_playable": "astral_cave_world:song_bird"
+                }
+              }
+            }
+          ]
+        },
+		{
+          "type": "minecraft:group",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:music_disc_11",
+              "modifier": {
+                "type": "minecraft:set_components",
+                "components": {
+                  "minecraft:jukebox_playable": "astral_cave_world:absent_effect"
+                }
+              }
+            }
+          ]
+        },
+		{
+          "type": "minecraft:group",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:music_disc_11",
+              "modifier": {
+                "type": "minecraft:set_components",
+                "components": {
+                  "minecraft:jukebox_playable": "astral_cave_world:accursed"
+                }
+              }
+            }
+          ]
+        },
+		{
+          "type": "minecraft:group",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:music_disc_11",
+              "modifier": {
+                "type": "minecraft:set_components",
+                "components": {
+                  "minecraft:jukebox_playable": "astral_cave_world:heat_death"
+                }
+              }
+            }
+          ]
+        },
+		{
+          "type": "minecraft:group",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:music_disc_11",
+              "modifier": {
+                "type": "minecraft:set_components",
+                "components": {
+                  "minecraft:jukebox_playable": "astral_cave_world:underground"
+                }
+              }
+            }
+          ]
+        },
+		{
+          "type": "minecraft:group",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:music_disc_11",
+              "modifier": {
+                "type": "minecraft:set_components",
+                "components": {
+                  "minecraft:jukebox_playable": "astral_cave_world:pressure_determined"
+                }
+              }
+            }
+          ]
+        },
+		{
+          "type": "minecraft:group",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:music_disc_11",
+              "modifier": {
+                "type": "minecraft:set_components",
+                "components": {
+                  "minecraft:jukebox_playable": "astral_cave_world:hermetic_star"
+                }
+              }
+            }
+          ]
+        },
+		{
+          "type": "minecraft:group",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:music_disc_11",
+              "modifier": {
+                "type": "minecraft:set_components",
+                "components": {
+                  "minecraft:jukebox_playable": "astral_cave_world:poison_system"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "condition": {
+        "type": "minecraft:damage_source_properties",
+        "predicate": {
+          "tags": [
+            {
+              "id": "minecraft:campfire",
+              "expected": true
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "random_sequence": "minecraft:entities/enderman"
+}

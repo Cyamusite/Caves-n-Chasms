@@ -1,0 +1,26 @@
+{
+  "parent": "astral_cave_world:astral_cave_world",
+  "criteria": {
+    "unactivated_stronghold_map_inventory": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {}
+        },
+        "items": [
+          {
+            "items": "minecraft:paper",
+            "components": {
+              "minecraft:item_name": "Unactivated Stronghold Map"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "astral_cave_world:give_stronghold_map"
+  }
+}

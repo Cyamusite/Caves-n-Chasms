@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "X": "minecraft:lapis_lazuli"
+  },
+  "pattern": [
+    "XXX",
+    "X X"
+  ],
+  "result": {
+    "id": "minecraft:iron_helmet",
+    "components": {
+      "minecraft:equippable": {
+        "slot": "head",
+        "equip_sound": "minecraft:item.armor.equip_diamond",
+        "asset_id": "astral_cave_world:lapis"
+      },
+      "minecraft:max_damage": 80,
+      "minecraft:item_name": {
+        "translate": "item.minecraft.lapis_helmet",
+        "fallback": "Lapis Helmet"
+      },
+      "minecraft:item_model": "astral_cave_world:lapis_helmet",
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "id": "minecraft:armor.helmet",
+          "amount": 1,
+          "operation": "add_value",
+          "slot": "head"
+        }
+      ]
+    }
+  }
+}

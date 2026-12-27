@@ -1,0 +1,28 @@
+{
+  "parent": "astral_packs:main",
+  "criteria": {
+    "test_block": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:flags": {
+              "is_sneaking": true
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:player_interacted_with_entity"
+    }
+  },
+  "requirements": [
+    [
+      "test_block"
+    ]
+  ],
+  "rewards": {
+    "function": "astral_cave_world:make_item_frame_invisible"
+  },
+  "sends_telemetry_event": false
+}

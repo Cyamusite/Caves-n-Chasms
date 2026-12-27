@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:jigsaw",
+  "biomes": "#minecraft:has_structure/shipwreck",
+  "max_distance_from_center": 1,
+  "size": 1,
+  "spawn_overrides": {},
+  "start_height": {
+    "type": "minecraft:uniform",
+    "min_inclusive": {
+      "absolute": 90
+    },
+    "max_inclusive": {
+      "absolute": 115
+    }
+  },
+  "start_pool": "astral_cave_world:custom_shipwreck",
+  "step": "surface_structures",
+  "use_expansion_hack": false,
+  "dimension_padding": 0
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": "minecraft:diamond"
+  },
+  "pattern": [
+    " #",
+    "# "
+  ],
+  "result": {
+    "components": {
+      "minecraft:max_damage": 1561,
+      "minecraft:item_name": "Diamond Shears"
+    },
+    "count": 1,
+    "id": "minecraft:shears"
+  }
+}

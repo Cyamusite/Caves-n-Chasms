@@ -1,0 +1,22 @@
+{
+  "parent": "astral_packs:main",
+  "criteria": {
+    "test_block": {
+      "conditions": {
+        "item": {
+          "items": "minecraft:test_block"
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    }
+  },
+  "requirements": [
+    [
+      "test_block"
+    ]
+  ],
+  "rewards": {
+    "function": "astral_cave_world:scrub_sponge_logic"
+  },
+  "sends_telemetry_event": false
+}

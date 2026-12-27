@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "mushroom_stew",
+  "ingredients": [
+    "minecraft:beetroot",
+    "minecraft:beetroot",
+    "minecraft:beetroot"
+  ],
+  "result": {
+    "id": "minecraft:sugar",
+    "components": {
+      "minecraft:food": {
+        "nutrition": 1,
+        "saturation": 0.1,
+        "can_always_eat": true
+      },
+      "minecraft:consumable": {}
+    },
+    "count": 6
+  }
+}

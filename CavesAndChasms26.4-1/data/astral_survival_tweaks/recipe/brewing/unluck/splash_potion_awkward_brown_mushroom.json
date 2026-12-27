@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:brewing",
+  "input": {
+    "item": "minecraft:splash_potion",
+    "potion_contents": {
+      "potions": "minecraft:awkward"
+    }
+  },
+  "output": {
+    "components": {
+      "minecraft:potion_contents": {
+        "custom_name": "unluck",
+        "custom_effects": [
+          {
+            "id": "minecraft:unluck",
+            "amplifier": 0,
+            "duration": 6000
+          }
+        ]
+      }
+    },
+    "id": "minecraft:splash_potion"
+  },
+  "reagent": {
+    "item": "minecraft:brown_mushroom"
+  }
+}

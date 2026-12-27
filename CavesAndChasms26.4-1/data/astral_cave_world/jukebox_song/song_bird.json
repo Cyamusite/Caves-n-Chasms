@@ -1,0 +1,11 @@
+{
+  "comparator_output": 3,
+  "description": {
+    "text": "AstraKhaos - #3 SØNG В1ЯD"
+  },
+  "length_in_seconds": 145,
+  "sound_event": {
+    "sound_id": "astral_cave_world:music_disc.song_bird",
+    "range": 64
+  }
+}

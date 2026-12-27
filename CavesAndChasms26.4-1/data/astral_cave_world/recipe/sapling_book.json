@@ -1,0 +1,414 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:book",
+    "#minecraft:saplings"
+  ],
+  "result": {
+    "id": "minecraft:written_book",
+    "components": {
+      "minecraft:written_book_content": {
+        "pages": [
+          [
+            {
+              "text": "Saplings and How to Grow Them!",
+              "bold": true
+            },
+            {
+              "text": "\n\nHave you ever looked to the sapling on the ground and thought to yourself \"Why won't you grow?\"\nWell wonder no further!\n\nThis book has that info for you.",
+              "bold": false
+            }
+          ],
+          [
+            {
+              "text": "Directory:",
+              "bold": true
+            },
+            {
+              "text": "\nOak",
+              "italic": true,
+              "bold": false,
+              "underlined": true,
+              "color": "blue",
+              "click_event": {
+                "action": "change_page",
+                "page": 3
+              }
+            },
+            {
+              "text": "\nSpruce",
+              "italic": true,
+              "bold": false,
+              "underlined": true,
+              "color": "blue",
+              "click_event": {
+                "action": "change_page",
+                "page": 5
+              }
+            },
+            {
+              "text": "\nBirch",
+              "italic": true,
+              "bold": false,
+              "underlined": true,
+              "color": "blue",
+              "click_event": {
+                "action": "change_page",
+                "page": 8
+              }
+            },
+            {
+              "text": "\nJungle",
+              "italic": true,
+              "bold": false,
+              "underlined": true,
+              "color": "blue",
+              "click_event": {
+                "action": "change_page",
+                "page": 9
+              }
+            },
+            {
+              "text": "\nAcacia",
+              "italic": true,
+              "bold": false,
+              "underlined": true,
+              "color": "blue",
+              "click_event": {
+                "action": "change_page",
+                "page": 11
+              }
+            },
+            {
+              "text": "\nDark Oak",
+              "italic": true,
+              "bold": false,
+              "underlined": true,
+              "color": "blue",
+              "click_event": {
+                "action": "change_page",
+                "page": 12
+              }
+            },
+            {
+              "text": "\nMangrove",
+              "italic": true,
+              "bold": false,
+              "underlined": true,
+              "color": "blue",
+              "click_event": {
+                "action": "change_page",
+                "page": 13
+              }
+            },
+            {
+              "text": "\nCherry",
+              "italic": true,
+              "bold": false,
+              "underlined": true,
+              "color": "blue",
+              "click_event": {
+                "action": "change_page",
+                "page": 15
+              }
+            },
+            {
+              "text": "\nPale Oak",
+              "italic": true,
+              "bold": false,
+              "underlined": true,
+              "color": "blue",
+              "click_event": {
+                "action": "change_page",
+                "page": 16
+              }
+            },
+            {
+              "text": "\nPoplar",
+              "italic": true,
+              "bold": false,
+              "underlined": true,
+              "color": "blue",
+              "click_event": {
+                "action": "change_page",
+                "page": 17
+              }
+            }
+          ],
+          [
+            {
+              "text": "Oak",
+              "italic": true,
+              "underlined": true,
+              "color": "blue",
+              "click_event": {
+                "action": "open_url",
+                "url": "https://minecraft.wiki/w/Oak"
+              }
+            },
+            {
+              "text": "\n\nAn oak requires a 1×1 column of unobstructed space at least 4 blocks above its sapling to grow, while the fancy oak variant requires 4-14 blocks above a sapling. Oaks can still grow when the base and trunk are enclosed on all sides.",
+              "italic": false,
+              "underlined": false,
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Oak (Continued)",
+              "italic": true,
+              "underlined": true,
+              "color": "blue",
+              "click_event": {
+                "action": "open_url",
+                "url": "https://minecraft.wiki/w/Oak"
+              }
+            },
+            {
+              "text": "\n\nTheir growth is not hindered by logs, leaves, dirt, or saplings.\n\nAn oak grown from a sapling within 2 blocks of a flower has a 5% chance of having a bee nest containing 2-3 bees.",
+              "italic": false,
+              "underlined": false,
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Spruce (1x1)",
+              "italic": true,
+              "underlined": true,
+              "color": "blue",
+              "click_event": {
+                "action": "open_url",
+                "url": "https://minecraft.wiki/w/Spruce"
+              }
+            },
+            {
+              "text": "\n\n1×1 spruces require a 5×5 column of unobstructed space at least 7 blocks above the sapling to grow. No horizontal clearance is needed at the base of the tree and 1 level above; that is, a sapling planted in a hole 2 blocks deep can still grow. ",
+              "italic": false,
+              "underlined": false,
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Spruce (2x2)",
+              "italic": true,
+              "underlined": true,
+              "color": "blue",
+              "click_event": {
+                "action": "open_url",
+                "url": "https://minecraft.wiki/w/Spruce"
+              }
+            },
+            {
+              "text": "\n\nTo grow a 2×2 tree (be it mega spruce or mega pine), four saplings must be placed adjacent to each other in a square. For growth to succeed, the three adjacent blocks outside the northwest corner of the square must be clear.",
+              "italic": false,
+              "underlined": false,
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Spruce (2x2) (Continued)",
+              "italic": true,
+              "underlined": true,
+              "color": "blue",
+              "click_event": {
+                "action": "open_url",
+                "url": "https://minecraft.wiki/w/Spruce"
+              }
+            },
+            {
+              "text": "\n\nThere also must be an unobstructed 5×5 column of blocks centered on the northwestern sapling, starting from the top of the sapling and at least 14 blocks tall, or up to the final height of the tree, which can be 30 blocks above ground.",
+              "italic": false,
+              "underlined": false,
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Birch",
+              "italic": true,
+              "underlined": true,
+              "color": "blue",
+              "click_event": {
+                "action": "open_url",
+                "url": "https://minecraft.wiki/w/Birch"
+              }
+            },
+            {
+              "text": "\n\nBirches require a 3×3 column of unobstructed space at least 6 blocks above the sapling to grow. Additionally, birches require 5×5 layers without obstruction for the top 3 layers of its final height. No horizontal clearance is needed at the base of the tree.",
+              "italic": false,
+              "underlined": false,
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Jungle (1x1)",
+              "italic": true,
+              "underlined": true,
+              "color": "blue",
+              "click_event": {
+                "action": "open_url",
+                "url": "https://minecraft.wiki/w/Jungle_Tree"
+              }
+            },
+            {
+              "text": "\n\n1×1 jungle trees require a 3×3 column of unobstructed space at least 5 blocks above the sapling to grow. Additionally, they require 5×5 layers without obstruction for the top 3 layers of its final height. No horizontal clearance is needed at the base.",
+              "italic": false,
+              "underlined": false,
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Jungle (2x2)",
+              "italic": true,
+              "underlined": true,
+              "color": "blue",
+              "click_event": {
+                "action": "open_url",
+                "url": "https://minecraft.wiki/w/Jungle_Tree"
+              }
+            },
+            {
+              "text": "\n\n2×2 jungle trees require a 5×5 column of unobstructed space at least 11 blocks above the saplings to grow. A 3×3 area is required at the base of the tree (the level of the saplings). They can grow up to 32 blocks high.",
+              "italic": false,
+              "underlined": false,
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Acacia",
+              "italic": true,
+              "underlined": true,
+              "color": "blue",
+              "click_event": {
+                "action": "open_url",
+                "url": "https://minecraft.wiki/w/Acacia"
+              }
+            },
+            {
+              "text": "\n\nAn acacia requires a 3×3 column of unobstructed space at least 6 blocks above the sapling. Additionally, the tree requires 5×5 layers without obstruction for the top 3 layers of its final height. No horizontal clearance is needed at the base of the tree.",
+              "italic": false,
+              "underlined": false,
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Dark Oak",
+              "italic": true,
+              "underlined": true,
+              "color": "blue",
+              "click_event": {
+                "action": "open_url",
+                "url": "https://minecraft.wiki/w/Dark_Oak"
+              }
+            },
+            {
+              "text": "\n\nThey require a 3×3 column of unobstructed space at least 7 blocks above the sapling to grow. Additionally, dark oak trees require a 5×5 column without obstruction for the next 3 layers of its final height. No horizontal clearance is needed at the base of the tree.",
+              "italic": false,
+              "underlined": false,
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Mangrove",
+              "italic": true,
+              "underlined": true,
+              "color": "blue",
+              "click_event": {
+                "action": "open_url",
+                "url": "https://minecraft.wiki/w/Mangrove"
+              }
+            },
+            {
+              "text": "\n\nThey require a minimum clear space of 5×5 to grow. However, they can grow in smaller spaces, like a 1×1 area, as long as the walls don't exceed 10 blocks in height from the block where the sapling is planted. In such cases, the tree grows on top of the confined space.",
+              "italic": false,
+              "underlined": false,
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Mangrove (Continued)",
+              "italic": true,
+              "underlined": true,
+              "color": "blue",
+              "click_event": {
+                "action": "open_url",
+                "url": "https://minecraft.wiki/w/Mangrove"
+              }
+            },
+            {
+              "text": "\n\nThe smallest box in which a tree can be planted is 5×5×5, and the tree's maximum size blueprint occupies a 13×13×18 volume.",
+              "italic": false,
+              "underlined": false,
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Cherry",
+              "italic": true,
+              "underlined": true,
+              "color": "blue",
+              "click_event": {
+                "action": "open_url",
+                "url": "https://minecraft.wiki/w/Cherry"
+              }
+            },
+            {
+              "text": "\n\nA cherry tree requires a 5×5 area of unobstructed space 8 blocks above its sapling to grow. No horizontal clearance is needed at the base of the tree. Their growth is not hindered by logs, leaves or saplings. ",
+              "italic": false,
+              "underlined": false,
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Pale Oak",
+              "italic": true,
+              "underlined": true,
+              "color": "blue",
+              "click_event": {
+                "action": "open_url",
+                "url": "https://minecraft.wiki/w/Pale_Oak"
+              }
+            },
+            {
+              "text": "\n\nThey require a 3×3 column of unobstructed space at least 7 blocks above the sapling to grow. Additionally, pale oak trees require a 5×5 column without obstruction for the next 3 layers of its final height. No horizontal clearance is needed at the base of the tree.",
+              "italic": false,
+              "underlined": false,
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Poplar",
+              "italic": true,
+              "underlined": true,
+              "color": "blue",
+              "click_event": {
+                "action": "open_url",
+                "url": "https://minecraft.wiki/w/Poplar"
+              }
+            },
+            {
+              "text": "\n\nA poplar sapling requires an empty space above it to grow into a poplar tree. Poplar saplings require a light level of at least 9 in the sapling block to grow naturally, similar to other tree saplings. When the sapling grows, it randomly selects one of three colors.",
+              "italic": false,
+              "underlined": false,
+              "color": "black"
+            }
+          ]
+        ],
+        "title": "How to Grow Saplings! v26.3-2",
+        "author": "Caves n' Chasms"
+      }
+    }
+  }
+}

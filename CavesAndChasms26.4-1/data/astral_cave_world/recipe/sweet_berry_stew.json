@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "mushroom_stew",
+  "ingredients": [
+    "minecraft:sweet_berries",
+    "minecraft:sweet_berries",
+    "minecraft:bowl"
+  ],
+  "result": {
+    "id": "minecraft:mushroom_stew",
+    "components": {
+      "minecraft:item_model": "astral_cave_world:sweet_berry_stew",
+      "minecraft:item_name": {
+        "translate": "item.minecraft.sweet_berry_stew",
+        "fallback": "Sweet Berry Stew"
+      }
+    }
+  }
+}

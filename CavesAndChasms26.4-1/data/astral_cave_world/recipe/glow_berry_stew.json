@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "mushroom_stew",
+  "ingredients": [
+    "minecraft:glow_berries",
+    "minecraft:glow_berries",
+    "minecraft:bowl"
+  ],
+  "result": {
+    "id": "minecraft:mushroom_stew",
+    "components": {
+      "minecraft:item_model": "astral_cave_world:glow_berry_stew",
+      "minecraft:item_name": {
+        "translate": "item.minecraft.glow_berry_stew",
+        "fallback": "Glow Berry Stew"
+      },
+      "minecraft:consumable": {
+        "on_consume_effects": [
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [
+              {
+                "id": "minecraft:glowing",
+                "duration": 120
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

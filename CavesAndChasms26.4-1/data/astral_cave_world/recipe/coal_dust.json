@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:coal"
+  ],
+  "result": {
+    "components": {
+      "!minecraft:consumable": {},
+      "!minecraft:food": {},
+      "minecraft:cooking_fuel": {
+        "burn_time": "astral_cave_world:cooking/time_coal_dust",
+        "speed_multiplier": "minecraft:cooking/speed_default"
+      },
+      "minecraft:item_model": "astral_cave_world:coal_dust",
+      "minecraft:item_name": {
+        "translate": "item.minecraft.coal_dust",
+        "fallback": "Coal Dust"
+      },
+      "minecraft:block_transformer": "minecraft:coal_dust",
+      "minecraft:provides_trim_material": "enhanced_trim_colors:coal_dust"
+    },
+    "count": 8,
+    "id": "minecraft:poisonous_potato"
+  }
+}

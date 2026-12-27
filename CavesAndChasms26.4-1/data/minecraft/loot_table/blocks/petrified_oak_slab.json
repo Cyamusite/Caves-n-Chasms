@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond",
+          "modifier": [
+            {
+              "type": "minecraft:apply_bonus",
+              "enchantment": "minecraft:fortune",
+              "formula": "minecraft:ore_drops"
+            },
+            {
+              "type": "minecraft:discard",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "minecraft:petrified_oak_slab",
+                "state": {
+                  "type": "bottom"
+                }
+              }
+            },
+            {
+              "type": "minecraft:discard",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "minecraft:petrified_oak_slab",
+                "state": {
+                  "type": "top"
+                }
+              }
+            },
+            {
+              "type": "minecraft:explosion_decay"
+            }
+          ]
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "minecraft:blocks/petrified_oak_slab"
+}

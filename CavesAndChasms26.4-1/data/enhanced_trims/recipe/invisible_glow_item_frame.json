@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    [
+      "minecraft:glow_item_frame"
+    ],
+    [
+      "minecraft:glass_pane"
+    ]
+  ],
+  "result": {
+    "components": {
+      "minecraft:entity_data": {
+        "id": "minecraft:glow_item_frame",
+        "Invisible": true
+      },
+      "minecraft:item_name": "Invisible Glow Item Frame"
+    },
+    "count": 1,
+    "id": "minecraft:glow_item_frame"
+  }
+}

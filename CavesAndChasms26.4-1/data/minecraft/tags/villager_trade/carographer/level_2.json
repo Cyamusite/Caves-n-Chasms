@@ -1,0 +1,21 @@
+{
+  "values": [
+    "minecraft:cartographer/2/glass_pane_emerald",
+    "minecraft:cartographer/2/emerald_and_compass_village_taiga_map",
+    "minecraft:cartographer/2/emerald_and_compass_explorer_swamp_map",
+    "minecraft:cartographer/2/emerald_and_compass_village_snowy_map",
+    "minecraft:cartographer/2/emerald_and_compass_village_savanna_map",
+    "minecraft:cartographer/2/emerald_and_compass_village_plains_map",
+    "minecraft:cartographer/2/emerald_and_compass_explorer_jungle_map",
+    "minecraft:cartographer/2/emerald_and_compass_village_desert_map",
+	
+    "astral_cave_world:cartographer/2/emerald_and_compass_village_birch_forest_map",
+    "astral_cave_world:cartographer/2/emerald_and_compass_village_cherry_grove_map",
+    "astral_cave_world:cartographer/2/emerald_and_compass_village_dappled_forest_map",
+    "astral_cave_world:cartographer/2/emerald_and_compass_village_dark_forest_map",
+    "astral_cave_world:cartographer/2/emerald_and_compass_village_jungle_map",
+    "astral_cave_world:cartographer/2/emerald_and_compass_village_mangrove_swamp_map",
+    "astral_cave_world:cartographer/2/emerald_and_compass_village_mushroom_fields_map",
+    "astral_cave_world:cartographer/2/emerald_and_compass_village_pale_garden_map"
+  ]
+}

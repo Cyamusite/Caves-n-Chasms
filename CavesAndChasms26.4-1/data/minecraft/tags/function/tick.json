@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values":[
+	  "astral_survival_tweaks:tick",
+	  "astral_cave_world:tick"
+  ]
+}

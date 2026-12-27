@@ -1,0 +1,45 @@
+{
+  "exclusive_set": "#astral_cave_world:exclusive_set/temperature",
+  "anvil_cost": 4,
+  "description": {
+    "translate": "enchantment.minecraft.freezing_aspect",
+    "fallback": "Freezing Aspect"
+  },
+  "effects": {
+    "minecraft:post_attack": [
+      {
+        "affected": "victim",
+        "effect": {
+          "type": "minecraft:apply_mob_effect",
+          "to_apply": "minecraft:freezing",
+          "min_duration": 10,
+          "max_duration": 20,
+          "min_amplifier": 0,
+          "max_amplifier": 1
+        },
+        "enchanted": "attacker",
+        "requirements": {
+          "type": "minecraft:damage_source_properties",
+          "predicate": {
+            "is_direct": true
+          }
+        }
+      }
+    ]
+  },
+  "max_cost": {
+    "base": 60,
+    "per_level_above_first": 20
+  },
+  "max_level": 2,
+  "min_cost": {
+    "base": 10,
+    "per_level_above_first": 20
+  },
+  "primary_items": "#minecraft:enchantable/melee_weapon",
+  "slots": [
+    "mainhand"
+  ],
+  "supported_items": "#minecraft:enchantable/fire_aspect",
+  "weight": 2
+}

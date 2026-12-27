@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    [
+      "minecraft:leather_horse_armor"
+    ]
+  ],
+  "result": {
+    "id": "minecraft:leather_horse_armor",
+    "components": {
+      "minecraft:equippable": {
+        "slot": "head",
+        "equip_sound": "minecraft:item.armor.equip_leather",
+        "swappable": true,
+        "equip_on_interact": true,
+        "can_be_sheared": true,
+        "shearing_sound": "minecraft:item.shears.snip"
+      },
+      "minecraft:item_name": "Wearable Leather Horse Armor"
+    },
+    "count": 1
+  }
+}

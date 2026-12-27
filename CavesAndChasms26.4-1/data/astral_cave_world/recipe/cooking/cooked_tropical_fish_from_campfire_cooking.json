@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "cookingtime": 600,
+  "experience": 0.35,
+  "ingredient": "minecraft:tropical_fish",
+  "result": {
+    "id": "minecraft:poisonous_potato",
+    "components": {
+      "minecraft:consumable": {
+        "on_consume_effects": [
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [],
+            "probability": 0
+          }
+        ]
+      },
+      "minecraft:item_name": "Cooked Tropical Fish",
+      "minecraft:food": {
+        "nutrition": 3,
+        "saturation": 3.1
+      }
+    }
+  }
+}

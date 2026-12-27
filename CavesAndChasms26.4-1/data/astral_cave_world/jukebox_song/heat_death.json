@@ -1,0 +1,11 @@
+{
+  "comparator_output": 3,
+  "description": {
+    "text": "AstraKhaos - #6 H3XT D3XTH"
+  },
+  "length_in_seconds": 151,
+  "sound_event": {
+    "sound_id": "astral_cave_world:music_disc.heat_death",
+    "range": 64
+  }
+}

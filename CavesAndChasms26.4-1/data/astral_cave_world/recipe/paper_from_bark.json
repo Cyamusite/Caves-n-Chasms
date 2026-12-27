@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "XX"
+  ],
+  "key": {
+    "X": [
+      "minecraft:jigsaw"
+    ]
+  },
+  "result": {
+    "id": "minecraft:paper",
+    "components": {},
+    "count": 2
+  }
+}
