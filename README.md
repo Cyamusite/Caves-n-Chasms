@@ -67,6 +67,17 @@ If some structures still don't generate as they should, let me know
 - Turtle Scute
 
 
+# Custom Items Info
+>### Rose Gold Tools/Weapons: 
+>![all tools and weapons in rose gold form](https://media.discordapp.net/attachments/1561164544062132324/1586947607442231438/image.png?ex=6b3327a1&is=6b31d621&hm=3368080a63097323c247981716068ee99af3ae5f26952ec1977252f1e6721500&format=webp&quality=lossless)  
+>Rose Gold tools/weapons has a durability of 512 with an enchantability of 19 and a block breaking speed of 40 allowing deepslate to be broken instantly with Efficiency V and Haste 2
+
+>### Tiered Shears
+>From left to right: Wood, Stone, Copper, Iron (Vanilla Shears), Golden, Rose Gold, Diamond, and Netherite
+![An image of the 8 types of shears including the vanilla type](https://media.discordapp.net/attachments/1561164544062132324/1586960439080784014/image.png?ex=6b333394&is=6b31e214&hm=0f5c2d0f7ca6ea7bb04731cd5d2062299cfa01472a2a9c240b058535237684eb&format=webp&quality=lossless)  
+>The Durability matches that of its vanilla counterpart: 59, 131, 190, 250, 32, 512, 1561, 2031
+
+
 # Crafting
 ### Existing Items:
 >
